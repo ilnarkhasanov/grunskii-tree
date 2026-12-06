@@ -1,9 +1,9 @@
+from pydantic.json_schema import SkipJsonSchema
 from datetime import datetime
 from typing import Literal, Self
 from uuid import UUID
 
 from pydantic import Field, model_validator
-from pydantic.json_schema import SkipJsonSchema
 
 from api.schemas import NonEmptyText, Pagination, PatchSchema, Schema
 
@@ -29,13 +29,19 @@ class StoryCreate(Schema):
 
 class StoryUpdate(PatchSchema):
     title: NonEmptyText | SkipJsonSchema[None] = None
-    content: str | SkipJsonSchema[None] = Field(default=None, min_length=1, max_length=200000)
+    content: str | SkipJsonSchema[None] = Field(
+        default=None, min_length=1, max_length=200000
+    )
     content_format: Literal["plain_text", "html"] | SkipJsonSchema[None] = None
-    person_ids: list[UUID] | SkipJsonSchema[None] = Field(default=None, min_length=1, max_length=2)
+    person_ids: list[UUID] | SkipJsonSchema[None] = Field(
+        default=None, min_length=1, max_length=2
+    )
 
     @model_validator(mode="after")
     def unique_people(self) -> Self:
-        if self.person_ids is not None and len(set(self.person_ids)) != len(self.person_ids):
+        if self.person_ids is not None and len(set(self.person_ids)) != len(
+            self.person_ids
+        ):
             raise ValueError("Story heroes must be distinct")
         return self
 
@@ -67,4 +73,6 @@ class ModerationDecision(Schema):
 
 
 class StoryFeed(Schema):
-    story: Story | None = Field(description="Null if there are no unexcluded published stories.")
+    story: Story | None = Field(
+        description="Null if there are no unexcluded published stories."
+    )

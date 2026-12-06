@@ -32,7 +32,9 @@ class PartnerCreate(Schema):
         return self
 
 
-RelationshipCreate = Annotated[ParentChildCreate | PartnerCreate, Field(discriminator="kind")]
+RelationshipCreate = Annotated[
+    ParentChildCreate | PartnerCreate, Field(discriminator="kind")
+]
 
 
 class ParentChild(ParentChildCreate):

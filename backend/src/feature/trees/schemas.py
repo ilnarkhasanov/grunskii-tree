@@ -1,6 +1,5 @@
-from uuid import UUID
-
 from pydantic.json_schema import SkipJsonSchema
+from uuid import UUID
 
 from api.schemas import NonEmptyText, Pagination, PatchSchema, Schema
 from feature.people.schemas import Person

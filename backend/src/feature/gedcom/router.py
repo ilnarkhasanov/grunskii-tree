@@ -30,7 +30,9 @@ async def import_gedcom(
     responses={
         200: {
             "content": {
-                "application/octet-stream": {"schema": {"type": "string", "format": "binary"}}
+                "application/octet-stream": {
+                    "schema": {"type": "string", "format": "binary"}
+                }
             },
             "headers": {"Content-Disposition": {"schema": {"type": "string"}}},
         }
