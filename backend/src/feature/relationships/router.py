@@ -17,9 +17,7 @@ def list_relationships(tree_id: UUID) -> RelationshipList:
     not_implemented()
 
 
-@router.post(
-    "", response_model=Relationship, status_code=201, operation_id="createRelationship"
-)
+@router.post("", response_model=Relationship, status_code=201, operation_id="createRelationship")
 def create_relationship(tree_id: UUID, body: RelationshipCreate) -> Relationship:
     not_implemented()
 

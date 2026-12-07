@@ -1,4 +1,3 @@
-from pydantic.json_schema import SkipJsonSchema
 import calendar
 from typing import Literal, Self
 from uuid import UUID
@@ -51,18 +50,12 @@ class PersonUpdate(PatchSchema):
     first_name: str | SkipJsonSchema[None] = Field(default=None, max_length=200)
     last_name: str | SkipJsonSchema[None] = Field(default=None, max_length=200)
     patronymic: str | SkipJsonSchema[None] = Field(default=None, max_length=200)
-    birth_date: PartialDate | None = Field(
-        default=None, json_schema_extra={"x-clearable": True}
-    )
-    death_date: PartialDate | None = Field(
-        default=None, json_schema_extra={"x-clearable": True}
-    )
+    birth_date: PartialDate | None = Field(default=None, json_schema_extra={"x-clearable": True})
+    death_date: PartialDate | None = Field(default=None, json_schema_extra={"x-clearable": True})
     life_status: Literal["unknown", "living", "deceased"] | SkipJsonSchema[None] = None
     biography: str | SkipJsonSchema[None] = Field(default=None, max_length=100000)
     notes: str | SkipJsonSchema[None] = Field(default=None, max_length=100000)
-    photo_url: HttpUrl | None = Field(
-        default=None, json_schema_extra={"x-clearable": True}
-    )
+    photo_url: HttpUrl | None = Field(default=None, json_schema_extra={"x-clearable": True})
 
 
 class Person(PersonCreate):

@@ -6,4 +6,10 @@ from fastapi import HTTPException
 
 
 def not_implemented() -> NoReturn:
-    raise HTTPException(status_code=501)
+    raise HTTPException(
+        status_code=501,
+        detail={
+            "code": "not_implemented",
+            "message": "API contract only. This operation is not implemented yet.",
+        },
+    )
