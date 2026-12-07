@@ -35,6 +35,7 @@ class PersonCreate(Schema):
     first_name: str = Field(default="", max_length=200)
     last_name: str = Field(default="", max_length=200)
     patronymic: str = Field(default="", max_length=200)
+    sex: Literal["male", "female"] = "male"
     birth_date: PartialDate | None = None
     death_date: PartialDate | None = None
     life_status: Literal["unknown", "living", "deceased"] = "unknown"
@@ -50,6 +51,7 @@ class PersonUpdate(PatchSchema):
     first_name: str | SkipJsonSchema[None] = Field(default=None, max_length=200)
     last_name: str | SkipJsonSchema[None] = Field(default=None, max_length=200)
     patronymic: str | SkipJsonSchema[None] = Field(default=None, max_length=200)
+    sex: Literal["male", "female"] = "male"
     birth_date: PartialDate | None = Field(default=None, json_schema_extra={"x-clearable": True})
     death_date: PartialDate | None = Field(default=None, json_schema_extra={"x-clearable": True})
     life_status: Literal["unknown", "living", "deceased"] | SkipJsonSchema[None] = None
