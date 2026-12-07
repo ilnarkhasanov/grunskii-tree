@@ -4,7 +4,7 @@ from uuid import UUID
 from fastapi import APIRouter, Query
 
 from api.contract import not_implemented
-from feature.trees.schemas import Tree, TreeGraph, TreePage, TreeUpdate
+from feature.trees.schemas import Tree, TreeGraph, TreePage
 
 router = APIRouter(prefix="/trees", tags=["Trees"])
 
@@ -19,11 +19,6 @@ def list_trees(
 
 @router.get("/{tree_id}", response_model=Tree, operation_id="getTree")
 def get_tree(tree_id: UUID) -> Tree:
-    not_implemented()
-
-
-@router.patch("/{tree_id}", response_model=Tree, operation_id="updateTree")
-def update_tree(tree_id: UUID, body: TreeUpdate) -> Tree:
     not_implemented()
 
 
