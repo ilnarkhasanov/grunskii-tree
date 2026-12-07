@@ -50,8 +50,6 @@ def update_story(tree_id: UUID, story_id: UUID, body: StoryUpdate) -> Story:
     not_implemented()
 
 
-@router.post(
-    "/{story_id}/moderation", response_model=Story, operation_id="moderateStory"
-)
+@router.post("/{story_id}/moderation", response_model=Story, operation_id="moderateStory")
 def moderate_story(tree_id: UUID, story_id: UUID, body: ModerationDecision) -> Story:
     not_implemented()
