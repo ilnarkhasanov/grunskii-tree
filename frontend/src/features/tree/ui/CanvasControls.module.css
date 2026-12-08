@@ -1,0 +1,8 @@
+@media (max-width: 48em) {
+  .panel {
+    left: 50% !important;
+    bottom: 68px !important;
+    transform: translateX(-50%);
+    z-index: 101;
+  }
+}

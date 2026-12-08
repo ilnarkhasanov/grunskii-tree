@@ -1,0 +1,22 @@
+.shell {
+  --mobile-brand-logo-size: 40px;
+  --mobile-brand-font-size: 24px;
+  --mobile-brand-gap: 10px;
+  --mobile-header-control-size: 44px;
+  --mobile-header-actions-gap: 12px;
+}
+
+.navLink:hover {
+  background-color: #e4ebe5 !important;
+  color: #214f40 !important;
+}
+
+@media (max-width: 26.25em) {
+  .shell {
+    --mobile-brand-logo-size: 34px;
+    --mobile-brand-font-size: 17px;
+    --mobile-brand-gap: 6px;
+    --mobile-header-control-size: 36px;
+    --mobile-header-actions-gap: 6px;
+  }
+}

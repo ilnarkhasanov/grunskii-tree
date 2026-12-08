@@ -151,6 +151,31 @@ export function PersonDetailsDrawer({
                 </Text>
               )}
             </Stack>
+
+            {person.notes.trim() && (
+              <>
+                <Divider color="#dfddd5" />
+                <Stack gap={14}>
+                  <Title
+                    order={3}
+                    fz={20}
+                    c="#29372f"
+                    style={{ fontFamily: "Georgia, 'Times New Roman', serif" }}
+                  >
+                    Заметка
+                  </Title>
+                  <Text
+                    c="#747872"
+                    fz={16}
+                    lh={1.6}
+                    fs="italic"
+                    style={{ fontFamily: "Georgia, 'Times New Roman', serif" }}
+                  >
+                    {person.notes}
+                  </Text>
+                </Stack>
+              </>
+            )}
           </Stack>
         )}
       </Box>

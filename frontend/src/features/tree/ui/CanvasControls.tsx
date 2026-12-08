@@ -18,9 +18,11 @@ import {
 import { Panel, useReactFlow } from "@xyflow/react";
 
 import type { GenerationLimit } from "../lib/filterGenerations";
+import styles from "./CanvasControls.module.css";
 
 interface CanvasControlsProps {
   rootPersonId: string;
+  rootPersonName: string;
   generationLimit: GenerationLimit;
   onGenerationLimitChange: (limit: GenerationLimit) => void;
 }
@@ -35,6 +37,7 @@ const generationOptions = [
 
 export function CanvasControls({
   rootPersonId,
+  rootPersonName,
   generationLimit,
   onGenerationLimitChange,
 }: CanvasControlsProps) {
@@ -55,10 +58,10 @@ export function CanvasControls({
   };
 
   return (
-    <Panel position="bottom-left">
+    <Panel position="bottom-left" className={styles.panel}>
       <Paper withBorder shadow="sm" p={4} radius="md">
         <Group gap={2}>
-          <Tooltip label="Ко мне (Алексей)">
+          <Tooltip label={`Ко мне (${rootPersonName})`}>
             <ActionIcon
               variant="light"
               aria-label="Показать корневого человека"

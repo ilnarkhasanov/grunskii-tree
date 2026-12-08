@@ -328,6 +328,11 @@ export function TreeCanvas({ graph, onPersonSelect }: TreeCanvasProps) {
         />
         <CanvasControls
           rootPersonId={graph.tree.root_person_id}
+          rootPersonName={
+            graph.people.find(
+              (person) => person.id === graph.tree.root_person_id,
+            )?.first_name || "Я"
+          }
           generationLimit={generationLimit}
           onGenerationLimitChange={changeGenerationLimit}
         />
