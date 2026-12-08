@@ -1,0 +1,4 @@
+# Local configuration and genealogy databases contain private data.
+.env
+*.sqlite3
+*.sqlite3-*
