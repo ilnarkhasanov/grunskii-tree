@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import pytest
 
 from feature.gedcom import service
@@ -118,3 +120,34 @@ def test_gedcom7_bom_and_unknown_life_status():
 def test_inconsistent_family_references_rejected(body):
     with pytest.raises(service.InvalidGedcom):
         service.parse_gedcom(gedcom(body), "Invalid")
+
+
+def test_tree_gedcom_fixture_contains_expected_people_and_relationships():
+    gedcom_file = Path(__file__).with_name("tree.ged")
+    graph, _ = service.parse_gedcom(gedcom_file.read_bytes(), "Fixture tree")
+
+    people = {
+        (
+            person.first_name,
+            person.last_name,
+            person.birth_date.year if person.birth_date else None,
+            person.birth_date.month if person.birth_date else None,
+            person.birth_date.day if person.birth_date else None,
+        ): person
+        for person in graph.people
+    }
+    father = people[("Анатолий", "Ростилов", 1971, 6, 1)]
+    mother = people[("Инна", "Грунская", 1975, 4, 17)]
+    child = people[("Алексей", "Грунский мяу", 2003, 4, 3)]
+
+    assert graph.tree.root_person_id == child.id
+    assert frozenset((father.id, mother.id)) in {
+        frozenset((relationship.person_a_id, relationship.person_b_id))
+        for relationship in graph.relationships
+        if relationship.kind == "partner"
+    }
+    assert {
+        (relationship.parent_id, relationship.child_id)
+        for relationship in graph.relationships
+        if relationship.kind == "parent_child"
+    } >= {(father.id, child.id), (mother.id, child.id)}
