@@ -5,10 +5,7 @@ import { testTreeGraph as mockTreeGraph } from "./testTreeGraph";
 import type { Person, TreeGraph } from "../model/types";
 import { adaptTreeGraph } from "./adaptTreeGraph";
 import { layoutTree } from "./layoutTree";
-import {
-  createLayoutModel,
-  createStablePersonOrder,
-} from "./treeLayoutModel";
+import { createLayoutModel, createStablePersonOrder } from "./treeLayoutModel";
 
 describe("layoutTree", () => {
   it("задает координаты каждому узлу", async () => {
@@ -73,12 +70,12 @@ describe("layoutTree", () => {
     const secondPartner = result.nodes.find(
       (node) => node.id === mockTreeGraph.people[5].id,
     )!;
-    const firstParents = mockTreeGraph.people.slice(0, 2).map(
-      (person) => result.nodes.find((node) => node.id === person.id)!,
-    );
-    const secondParents = mockTreeGraph.people.slice(2, 4).map(
-      (person) => result.nodes.find((node) => node.id === person.id)!,
-    );
+    const firstParents = mockTreeGraph.people
+      .slice(0, 2)
+      .map((person) => result.nodes.find((node) => node.id === person.id)!);
+    const secondParents = mockTreeGraph.people
+      .slice(2, 4)
+      .map((person) => result.nodes.find((node) => node.id === person.id)!);
     const branchCenter = (parents: typeof firstParents) =>
       parents.reduce((sum, parent) => sum + parent.position.x + 140, 0) /
       parents.length;
@@ -132,9 +129,7 @@ describe("layoutTree", () => {
   });
 
   it("повторно выравнивает родителей по центру над детьми", async () => {
-    const result = await layoutTree(
-      adaptTreeGraph(fullGraph as TreeGraph),
-    );
+    const result = await layoutTree(adaptTreeGraph(fullGraph as TreeGraph));
     const parentIds = ["I1023894", "I207450"];
     const childIds = [
       "I123698",
@@ -145,9 +140,7 @@ describe("layoutTree", () => {
       "I940174",
     ];
     const positionsFor = (ids: string[]) =>
-      ids.map(
-        (id) => result.nodes.find((node) => node.id === id)!.position.x,
-      );
+      ids.map((id) => result.nodes.find((node) => node.id === id)!.position.x);
     const centerOf = (positions: number[]) =>
       (Math.min(...positions) + Math.max(...positions)) / 2;
 
@@ -174,6 +167,10 @@ describe("layoutTree", () => {
         stablePersonOrder.get(person.id),
       );
       expect(savedOrders.every((order) => order !== undefined)).toBe(true);
+      expect(savedOrders).toEqual(
+        [...(savedOrders as number[])].sort((left, right) => left - right),
+      );
+      expect(new Set(savedOrders).size).toBe(savedOrders.length);
       expect(reducedModel.layoutOrder.get(unit.id)).toBe(
         Math.min(...(savedOrders as number[])),
       );

@@ -456,6 +456,19 @@ export function createLayoutModel(
       }
     }
 
+    if (stablePersonOrder) {
+      unit.people.sort((left, right) => {
+        const leftOrder = stablePersonOrder.get(left.id);
+        const rightOrder = stablePersonOrder.get(right.id);
+
+        if (leftOrder === undefined && rightOrder === undefined) return 0;
+        if (leftOrder === undefined) return 1;
+        if (rightOrder === undefined) return -1;
+
+        return leftOrder - rightOrder;
+      });
+    }
+
     if (primaryParentFamilyId) {
       childUnitsByFamily.set(primaryParentFamilyId, [
         ...(childUnitsByFamily.get(primaryParentFamilyId) ?? []),
@@ -539,11 +552,17 @@ export function createLayoutModel(
 // Функция один раз вычисляет стабильный порядок людей в дереве
 export function createStablePersonOrder(graph: FlowGraph) {
   const model = createLayoutModel(graph);
+  const personOrderStep =
+    Math.max(0, ...model.units.map((unit) => unit.people.length)) + 1;
 
   return new Map(
     model.units.flatMap((unit) => {
-      const order = model.layoutOrder.get(unit.id) ?? 0;
-      return unit.people.map((person) => [person.id, order] as const);
+      const unitOrder = model.layoutOrder.get(unit.id) ?? 0;
+
+      return unit.people.map(
+        (person, personIndex) =>
+          [person.id, unitOrder * personOrderStep + personIndex] as const,
+      );
     }),
   );
 }
