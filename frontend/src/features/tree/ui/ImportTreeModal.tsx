@@ -135,15 +135,11 @@ export function ImportTreeModal({ opened, onClose }: ImportTreeModalProps) {
           fz={{ base: 14, sm: 16 }}
           lh={1.45}
         >
-          Загрузите текстовый файл GEDCOM. Имена, даты, связи и заметки
-          появятся в дереве автоматически.
+          Загрузите текстовый файл GEDCOM. Имена, даты, связи и заметки появятся
+          в дереве автоматически.
         </Text>
 
-        <Box
-          mt={{ base: 20, sm: 28 }}
-          w="100%"
-          pos="relative"
-        >
+        <Box mt={{ base: 20, sm: 28 }} w="100%" pos="relative">
           <Box
             component="button"
             type="button"
