@@ -29,24 +29,24 @@ import { TreePage } from "../features/tree/ui/TreePage";
 import { ImportTreeModal } from "../features/tree/ui/ImportTreeModal";
 import styles from "./App.module.css";
 
-function RootPersonAvatar() {
+function SessionPersonAvatar() {
   const treeRoute = useMatch("/trees/:treeId");
   const treeQuery = useTreeGraph(treeRoute?.params.treeId);
-  const rootPerson = treeQuery.data?.people.find(
-    (person) => person.id === treeQuery.data.tree.root_person_id,
+  const sessionPerson = treeQuery.data?.people.find(
+    (person) => person.id === treeQuery.data.tree.session_person_id,
   );
 
-  if (!rootPerson) return null;
+  if (!sessionPerson) return null;
 
   return (
-    <Tooltip label={getFullName(rootPerson)}>
+    <Tooltip label={getFullName(sessionPerson)}>
       <Avatar
-        src={rootPerson.photo_url || undefined}
-        alt={getFullName(rootPerson)}
+        src={sessionPerson.photo_url || undefined}
+        alt={getFullName(sessionPerson)}
         size="var(--mobile-header-control-size)"
         color="forest"
       >
-        {getInitials(rootPerson)}
+        {getInitials(sessionPerson)}
       </Avatar>
     </Tooltip>
   );
@@ -210,7 +210,7 @@ export function App() {
             >
               Экспорт
             </Button>
-            <RootPersonAvatar />
+            <SessionPersonAvatar />
           </Group>
         </Group>
       </AppShell.Header>

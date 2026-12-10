@@ -697,14 +697,35 @@ export async function layoutTree(
   compactPlacementRootGaps(model, positions, placementRootByUnit);
   centerSingleFamilyParentsOverChildren(model, positions);
 
-  for (const family of model.families) {
-    const memberPositions = (model.membersByFamily.get(family.id) ?? [])
-      .map((id) => positions.get(id))
-      .filter((position): position is { x: number; y: number } =>
-        Boolean(position),
-      );
+  const partnerFamilyCountByPerson = new Map<string, number>();
 
-    const averageX =
+  for (const members of model.membersByFamily.values()) {
+    if (members.length < 2) continue;
+
+    for (const memberId of members) {
+      partnerFamilyCountByPerson.set(
+        memberId,
+        (partnerFamilyCountByPerson.get(memberId) ?? 0) + 1,
+      );
+    }
+  }
+
+  for (const family of model.families) {
+    const familyMemberIds = model.membersByFamily.get(family.id) ?? [];
+    const memberEntries = familyMemberIds
+      .map((id) => {
+        const position = positions.get(id);
+        return position ? { id, position } : undefined;
+      })
+      .filter(
+        (
+          entry,
+        ): entry is { id: string; position: { x: number; y: number } } =>
+          Boolean(entry),
+      );
+    const memberPositions = memberEntries.map((entry) => entry.position);
+
+    let connectionX =
       memberPositions.length > 0
         ? memberPositions.reduce(
             (sum, position) => sum + position.x + PERSON_WIDTH / 2,
@@ -712,13 +733,31 @@ export async function layoutTree(
           ) / memberPositions.length
         : 0;
 
+    if (memberEntries.length === 2) {
+      const [left, right] = [...memberEntries].sort(
+        (first, second) => first.position.x - second.position.x,
+      );
+      const hasPersonBetween =
+        right.position.x - left.position.x > PERSON_WIDTH + PERSON_GAP + 1;
+
+      if (hasPersonBetween) {
+        const leftFamilyCount = partnerFamilyCountByPerson.get(left.id) ?? 0;
+        const rightFamilyCount = partnerFamilyCountByPerson.get(right.id) ?? 0;
+
+        connectionX =
+          rightFamilyCount > leftFamilyCount
+            ? left.position.x + PERSON_WIDTH + PERSON_GAP / 2
+            : right.position.x - PERSON_GAP / 2;
+      }
+    }
+
     const parentY = Math.max(
       0,
       ...memberPositions.map((position) => position.y),
     );
 
     positions.set(family.id, {
-      x: averageX - FAMILY_SIZE / 2,
+      x: connectionX - FAMILY_SIZE / 2,
       y: parentY + PERSON_HEIGHT / 2 - FAMILY_SIZE / 2,
     });
   }
@@ -757,6 +796,11 @@ export async function layoutTree(
         : [];
       const drawsPartnerLine =
         partnerMembers.length > 1 && edge.source === partnerMembers[0];
+      const partnerUnitId = model.unitByPerson.get(edge.source);
+      const partnerObstacleIds = partnerUnitId
+        ? (model.unitById.get(partnerUnitId)?.people.map((person) => person.id) ??
+          [])
+        : [];
       return {
         ...edge,
         type: "tree",
@@ -765,7 +809,11 @@ export async function layoutTree(
           treePath:
             partnerFamily && partnerMembers.length > 1
               ? drawsPartnerLine
-                ? partnerPath(partnerMembers, positions)
+                ? partnerPath(
+                    partnerMembers,
+                    positions,
+                    partnerObstacleIds,
+                  )
                 : undefined
               : source && target
                 ? orthogonalPath(source, target, sourceIsFamily)

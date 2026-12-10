@@ -20,15 +20,20 @@ import { Panel, useReactFlow } from "@xyflow/react";
 import type { GenerationLimit } from "../lib/filterGenerations";
 import styles from "./CanvasControls.module.css";
 
+const viewportAnimation = {
+  duration: 450,
+  interpolate: "smooth" as const,
+};
+
 interface CanvasControlsProps {
-  rootPersonId: string;
-  rootPersonName: string;
+  sessionPersonId: string;
+  sessionPersonName: string;
   generationLimit: GenerationLimit;
   onGenerationLimitChange: (limit: GenerationLimit) => void;
+  onFocusSessionPerson: () => void;
 }
 
 const generationOptions = [
-  { label: "1", value: "1" },
   { label: "2", value: "2" },
   { label: "3", value: "3" },
   { label: "4", value: "4" },
@@ -36,24 +41,26 @@ const generationOptions = [
 ];
 
 export function CanvasControls({
-  rootPersonId,
-  rootPersonName,
+  sessionPersonId,
+  sessionPersonName,
   generationLimit,
   onGenerationLimitChange,
+  onFocusSessionPerson,
 }: CanvasControlsProps) {
   const flow = useReactFlow();
 
-  const focusRootPerson = () => {
-    const rootNode = flow.getNode(rootPersonId);
-    if (!rootNode) return;
+  const focusSessionPerson = () => {
+    onFocusSessionPerson();
+    const sessionNode = flow.getNode(sessionPersonId);
+    if (!sessionNode) return;
 
-    const width = rootNode.measured?.width ?? rootNode.width ?? 280;
-    const height = rootNode.measured?.height ?? rootNode.height ?? 128;
+    const width = sessionNode.measured?.width ?? sessionNode.width ?? 280;
+    const height = sessionNode.measured?.height ?? sessionNode.height ?? 128;
 
     flow.setCenter(
-      rootNode.position.x + width / 2,
-      rootNode.position.y + height / 2,
-      { zoom: 1, duration: 300 },
+      sessionNode.position.x + width / 2,
+      sessionNode.position.y + height / 2,
+      { ...viewportAnimation, zoom: flow.getZoom() },
     );
   };
 
@@ -61,11 +68,11 @@ export function CanvasControls({
     <Panel position="bottom-left" className={styles.panel}>
       <Paper withBorder shadow="sm" p={4} radius="md">
         <Group gap={2}>
-          <Tooltip label={`Ко мне (${rootPersonName})`}>
+          <Tooltip label={`Ко мне (${sessionPersonName})`}>
             <ActionIcon
               variant="light"
-              aria-label="Показать корневого человека"
-              onClick={focusRootPerson}
+              aria-label="Показать пользователя сессии"
+              onClick={focusSessionPerson}
             >
               <IconUser size={18} />
             </ActionIcon>
@@ -84,7 +91,7 @@ export function CanvasControls({
             <Popover.Dropdown>
               <Stack gap="sm">
                 <Text size="sm" fw={600}>
-                  Поколения выше и ниже главного человека
+                  Поколения предков выбранного человека
                 </Text>
                 <SegmentedControl
                   fullWidth
@@ -108,7 +115,7 @@ export function CanvasControls({
               variant="subtle"
               color="gray"
               aria-label="Уменьшить"
-              onClick={() => flow.zoomOut()}
+              onClick={() => flow.zoomOut(viewportAnimation)}
             >
               <IconMinus size={18} />
             </ActionIcon>
@@ -118,7 +125,7 @@ export function CanvasControls({
               variant="subtle"
               color="gray"
               aria-label="Увеличить"
-              onClick={() => flow.zoomIn()}
+              onClick={() => flow.zoomIn(viewportAnimation)}
             >
               <IconPlus size={18} />
             </ActionIcon>
@@ -128,7 +135,9 @@ export function CanvasControls({
               variant="subtle"
               color="gray"
               aria-label="Показать всё дерево"
-              onClick={() => flow.fitView({ padding: 0.18, duration: 300 })}
+              onClick={() =>
+                flow.fitView({ padding: 0.18, ...viewportAnimation })
+              }
             >
               <IconFocusCentered size={18} />
             </ActionIcon>

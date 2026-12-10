@@ -8,8 +8,8 @@ export type PersonNodeData = {
   fullName: string;
   initials: string;
   lifeYears: string;
-  isRoot: boolean;
-  isLayoutRoot: boolean;
+  isSessionPerson: boolean;
+  isLayoutFocus: boolean;
   isRelationshipHighlighted?: boolean;
   hasChildren: boolean;
   descendantsCollapsed?: boolean;
@@ -36,7 +36,7 @@ const familyIdFor = (personIds: string[]) =>
 
 export function adaptTreeGraph(
   graph: TreeGraph,
-  layoutRootPersonId = graph.tree.root_person_id,
+  layoutFocusPersonId = graph.tree.session_person_id,
 ): FlowGraph {
   const parentIds = new Set(
     graph.relationships
@@ -53,8 +53,8 @@ export function adaptTreeGraph(
       fullName: getFullName(person),
       initials: getInitials(person),
       lifeYears: getLifeYears(person),
-      isRoot: person.id === graph.tree.root_person_id,
-      isLayoutRoot: person.id === layoutRootPersonId,
+      isSessionPerson: person.id === graph.tree.session_person_id,
+      isLayoutFocus: person.id === layoutFocusPersonId,
       hasChildren: parentIds.has(person.id),
     },
   }));

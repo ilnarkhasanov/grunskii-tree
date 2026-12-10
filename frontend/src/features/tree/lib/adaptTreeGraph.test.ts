@@ -14,8 +14,9 @@ describe("adaptTreeGraph", () => {
     expect(personNodes).toHaveLength(mockTreeGraph.people.length);
     expect(familyNodes).toHaveLength(3);
     expect(
-      personNodes.find((node) => node.id === mockTreeGraph.tree.root_person_id)
-        ?.data.isRoot,
+      personNodes.find(
+        (node) => node.id === mockTreeGraph.tree.session_person_id,
+      )?.data.isSessionPerson,
     ).toBe(true);
   });
 

@@ -38,21 +38,29 @@ const edgeTypes = {
   tree: TreeEdge,
 };
 
+const viewportAnimation = {
+  duration: 450,
+  interpolate: "smooth" as const,
+};
+
 interface TreeCanvasProps {
   graph: TreeGraph;
   onPersonSelect: (person: Person) => void;
 }
 
 export function TreeCanvas({ graph, onPersonSelect }: TreeCanvasProps) {
-  const layoutRootPersonId = graph.tree.root_person_id;
+  const [selectedPersonId, setSelectedPersonId] = useState(
+    graph.tree.session_person_id,
+  );
+  const layoutFocusPersonId = selectedPersonId;
   const [collapsedPersonIds, setCollapsedPersonIds] = useState<Set<string>>(
     () => new Set(),
   );
   const [generationLimit, setGenerationLimit] = useState<GenerationLimit>(3);
 
   const generationFilteredGraph = useMemo(
-    () => filterGenerations(graph, generationLimit),
-    [generationLimit, graph],
+    () => filterGenerations(graph, generationLimit, selectedPersonId),
+    [generationLimit, graph, selectedPersonId],
   );
 
   const visibleGraph = useMemo(
@@ -61,8 +69,8 @@ export function TreeCanvas({ graph, onPersonSelect }: TreeCanvasProps) {
   );
 
   const fullAdaptedGraph = useMemo(
-    () => adaptTreeGraph(graph, layoutRootPersonId),
-    [graph, layoutRootPersonId],
+    () => adaptTreeGraph(graph, layoutFocusPersonId),
+    [graph, layoutFocusPersonId],
   );
 
   const stablePersonOrder = useMemo(
@@ -81,20 +89,30 @@ export function TreeCanvas({ graph, onPersonSelect }: TreeCanvasProps) {
   );
 
   const adaptedGraph = useMemo(
-    () => adaptTreeGraph(visibleGraph, layoutRootPersonId),
-    [layoutRootPersonId, visibleGraph],
+    () => adaptTreeGraph(visibleGraph, layoutFocusPersonId),
+    [layoutFocusPersonId, visibleGraph],
   );
 
   const [flowGraph, setFlowGraph] = useState<FlowGraph | null>(null);
   const [layoutError, setLayoutError] = useState<string | null>(null);
-  const [selectedPersonId, setSelectedPersonId] = useState<string | null>(null);
   const previousPositions = useRef(new Map<string, { x: number; y: number }>());
   const pendingStableAnchorId = useRef<string | null>(null);
+  const pendingCameraFocusId = useRef<string | null>(null);
+  const flowInstance = useRef<ReactFlowInstance<TreeFlowNode, Edge> | null>(
+    null,
+  );
 
   useEffect(() => {
+    setSelectedPersonId(graph.tree.session_person_id);
     setCollapsedPersonIds(new Set());
     previousPositions.current.clear();
-  }, [graph.tree.id, graph.tree.root_person_id]);
+  }, [graph.tree.id, graph.tree.session_person_id]);
+
+  const selectLayoutPerson = useCallback((personId: string) => {
+    pendingStableAnchorId.current = personId;
+    pendingCameraFocusId.current = personId;
+    setSelectedPersonId(personId);
+  }, []);
 
   const toggleDescendants = useCallback((personId: string) => {
     pendingStableAnchorId.current = personId;
@@ -108,10 +126,10 @@ export function TreeCanvas({ graph, onPersonSelect }: TreeCanvasProps) {
 
   const changeGenerationLimit = useCallback(
     (limit: GenerationLimit) => {
-      pendingStableAnchorId.current = layoutRootPersonId;
+      pendingStableAnchorId.current = selectedPersonId;
       setGenerationLimit(limit);
     },
-    [layoutRootPersonId],
+    [selectedPersonId],
   );
 
   const relationshipHighlight = useMemo(() => {
@@ -171,7 +189,6 @@ export function TreeCanvas({ graph, onPersonSelect }: TreeCanvasProps) {
 
       return {
         ...edge,
-        zIndex: 10,
         style: {
           ...edge.style,
           stroke: "#806579",
@@ -181,9 +198,12 @@ export function TreeCanvas({ graph, onPersonSelect }: TreeCanvasProps) {
     });
 
     return {
-      edges: edges.sort(
-        (left, right) => (left.zIndex ?? 0) - (right.zIndex ?? 0),
-      ),
+      // Подсвеченные линии рисуются после обычных, но остаются в общем слое
+      // рёбер под карточками людей.
+      edges: edges.sort((left, right) => {
+        const isHighlighted = (edge: Edge) => edge.style?.stroke === "#806579";
+        return Number(isHighlighted(left)) - Number(isHighlighted(right));
+      }),
       personIds,
     };
   }, [flowGraph, selectedPersonId]);
@@ -192,7 +212,7 @@ export function TreeCanvas({ graph, onPersonSelect }: TreeCanvasProps) {
     let active = true;
     setLayoutError(null);
 
-    const stableAnchorId = pendingStableAnchorId.current ?? layoutRootPersonId;
+    const stableAnchorId = pendingStableAnchorId.current ?? layoutFocusPersonId;
     const stablePosition = previousPositions.current.get(stableAnchorId);
     layoutTree(adaptedGraph, {
       stablePersonOrder,
@@ -209,6 +229,24 @@ export function TreeCanvas({ graph, onPersonSelect }: TreeCanvasProps) {
             pendingStableAnchorId.current = null;
           }
           setFlowGraph(result);
+          const cameraFocusId = pendingCameraFocusId.current;
+          const focusNode = cameraFocusId
+            ? result.nodes.find((node) => node.id === cameraFocusId)
+            : undefined;
+
+          if (focusNode && flowInstance.current) {
+            pendingCameraFocusId.current = null;
+            requestAnimationFrame(() => {
+              const instance = flowInstance.current;
+              if (!instance) return;
+
+              instance.setCenter(
+                focusNode.position.x + 140,
+                focusNode.position.y + 64,
+                { ...viewportAnimation, zoom: instance.getZoom() },
+              );
+            });
+          }
         }
       })
       .catch((error: unknown) => {
@@ -224,7 +262,7 @@ export function TreeCanvas({ graph, onPersonSelect }: TreeCanvasProps) {
     return () => {
       active = false;
     };
-  }, [adaptedGraph, layoutRootPersonId, stablePersonOrder]);
+  }, [adaptedGraph, layoutFocusPersonId, stablePersonOrder]);
 
   const displayedNodes = useMemo<TreeFlowNode[]>(
     () =>
@@ -262,7 +300,7 @@ export function TreeCanvas({ graph, onPersonSelect }: TreeCanvasProps) {
 
   const handleNodeClick: NodeMouseHandler<TreeFlowNode> = (_event, node) => {
     if (node.type === "person") {
-      setSelectedPersonId(node.id);
+      selectLayoutPerson(node.id);
     }
   };
 
@@ -271,18 +309,21 @@ export function TreeCanvas({ graph, onPersonSelect }: TreeCanvasProps) {
   const focusInitialPerson = (
     instance: ReactFlowInstance<TreeFlowNode, Edge>,
   ) => {
-    const rootNode = flowGraph?.nodes.find(
-      (node) => node.id === graph.tree.root_person_id,
+    flowInstance.current = instance;
+    const sessionNode = flowGraph?.nodes.find(
+      (node) => node.id === graph.tree.session_person_id,
     );
 
-    if (!rootNode) {
+    if (!sessionNode) {
       instance.fitView({ padding: 0.18 });
       return;
     }
 
-    instance.setCenter(rootNode.position.x + 140, rootNode.position.y + 64, {
-      zoom: 1,
-    });
+    instance.setCenter(
+      sessionNode.position.x + 140,
+      sessionNode.position.y + 64,
+      { zoom: 1 },
+    );
   };
 
   if (layoutError) {
@@ -309,7 +350,6 @@ export function TreeCanvas({ graph, onPersonSelect }: TreeCanvasProps) {
         nodeTypes={nodeTypes}
         edgeTypes={edgeTypes}
         onNodeClick={handleNodeClick}
-        onPaneClick={() => setSelectedPersonId(null)}
         onInit={focusInitialPerson}
         nodesDraggable={false}
         nodesConnectable={false}
@@ -327,14 +367,17 @@ export function TreeCanvas({ graph, onPersonSelect }: TreeCanvasProps) {
           bgColor="#f8f6ef"
         />
         <CanvasControls
-          rootPersonId={graph.tree.root_person_id}
-          rootPersonName={
+          sessionPersonId={graph.tree.session_person_id}
+          sessionPersonName={
             graph.people.find(
-              (person) => person.id === graph.tree.root_person_id,
+              (person) => person.id === graph.tree.session_person_id,
             )?.first_name || "Я"
           }
           generationLimit={generationLimit}
           onGenerationLimitChange={changeGenerationLimit}
+          onFocusSessionPerson={() =>
+            selectLayoutPerson(graph.tree.session_person_id)
+          }
         />
       </ReactFlow>
     </Box>

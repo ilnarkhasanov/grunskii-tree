@@ -13,7 +13,7 @@ export interface PartialDate {
 export interface Tree {
   id: string;
   title: string;
-  root_person_id: string;
+  session_person_id: string;
 }
 
 export interface Person {
