@@ -4,3 +4,4 @@ frontend/node_modules/
 frontend/dist/
 frontend/.env
 frontend/public/mock-data/
+.DS_store

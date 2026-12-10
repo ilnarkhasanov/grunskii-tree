@@ -1,0 +1,3772 @@
+﻿0 HEAD
+1 GEDC
+2 VERS 7.0
+1 SOUR MB3
+2 NAME MB3
+2 DATA FamilyTree
+0 @I492736@ INDI
+1 NAME Алексей /Грунский мяу/
+2 GIVN Алексей
+2 SURN Грунский мяу
+1 NAME Санкт-Петербург
+1 SEX M
+1 BIRT
+2 DATE 3 APR 2003
+1 FAMC @F1290844@
+1 NOTE Программист
+1 OBJE @O492736@
+0 @I216382@ INDI
+1 NAME Анатолий /Ростилов/
+2 GIVN Анатолий
+2 SURN Ростилов
+1 SEX M
+1 BIRT
+2 DATE 1 JUN 1971
+1 FAMC @F1276174@
+1 FAMS @F1290844@
+1 FAMS @F2039654@
+1 NOTE 2014. Дорожные работы в Набережных Челнах
+2 CONT Анатолий Алексеевич Ростилов руководил ООО ПКФ «Автострой». В августе 2014 года он рассказывал «Челнинским известиям» о ремонте городских и поселковых дорог.
+2 CONT На проспекте Мусы Джалиля в посёлке ГЭС ремонт начался между остановками «Центральная» и «Поликлиника». У мемориала «Родина-мать» заменили верхний слой асфальта. В программе участвовали «Автострой» и ПАД. Газета не указывает, как они поделили этот участок. Главный инженер «Автостроя» Рустем Губайдуллин также назвал улицу Магистральную в числе ближайших планов. Отдельного подтверждения выполнения работ компанией на этой улице не найдено.
+2 CONT На Набережночелнинском проспекте мост через Челнинку у остановки «Пединститут» готовили к прокладке трамвая. О ходе ремонта газете рассказывал главный инженер «Автостроя». 11 августа исполком оценивал готовность в 90%.
+2 CONT В отдельную программу ремонта поселковых дорог входили улицы Крахмальная и Кирова на Элеваторной Горе, Земляков и Утробина в Орловке. 1 августа газета назвала «Автострой» исполнителем работ в этих посёлках. 28 августа она сообщила о завершении программы. Дороги покрыли песчано-щебёночной смесью. Связь компании с четырьмя улицами установлена по адресному списку и сообщениям о ходе работ.
+2 CONT Источники — «Челнинские известия», 2014 год.
+2 CONT Репортаж с проспекта Мусы Джалиля — https://chelny-izvest.ru/news/facts/28023-bolshoy-yamochnyy-remont-v-chelnakh-nachalsya-s-poselka-ges
+2 CONT Ремонт моста у Пединститута — https://chelny-izvest.ru/news/facts/29452-chelny-stoyat-v-probkakh-iz-za-odnovremennogo-remonta-neskolkikh-dorog
+2 CONT Сообщение исполкома от 11 августа — https://chelny-izvest.ru/news/city/30729-do-kontsa-avgusta-v-chelnakh-otremontiruyut-most-po-naberezhnochelninskomu-prospektu-a-v-oktyabre-sdadut-most-na-elevatornuyu-goru
+2 CONT Список поселковых дорог — https://chelny-izvest.ru/news/city/28014-v-chelnakh-sobralis-otremontirovat-11-poselkovykh-dorog
+2 CONT Комментарий Анатолия Ростилова от 1 августа — https://chelny-izvest.ru/news/city/30477-v-chelnakh-zavershayut-remont-dorog
+2 CONT Итоги программы от 28 августа — https://chelny-izvest.ru/news/city/31170-poselkovye-dorogi-v-naberezhnykh-chelnakh-otremontirovali
+1 OBJE @O216382@
+0 @I128552@ INDI
+1 NAME Инна /Грунская/
+2 GIVN Инна
+2 SURN Грунская
+1 NAME Набережные Челны
+1 SEX F
+1 BIRT
+2 DATE 17 APR 1975
+1 FAMC @F1058170@
+1 FAMS @F1290844@
+1 OBJE @O128552@
+0 @I159954@ INDI
+1 NAME Александр /Грунский/
+2 GIVN Александр
+2 SURN Грунский
+1 SEX M
+1 BIRT
+2 DATE 21 NOV 1951
+1 FAMC @F1131916@
+1 FAMS @F1058170@
+1 OBJE @O159954@
+0 @I815010@ INDI
+1 NAME Лидия /Грунская/
+2 GIVN Лидия
+2 SURN Грунская
+1 NAME Еманжелинск
+1 SEX F
+1 BIRT
+2 DATE 11 APR 1953
+1 FAMC @F1148700@
+1 FAMS @F1058170@
+1 OBJE @O815010@
+0 @I467609@ INDI
+1 NAME Екатерина /Абзалова/
+2 GIVN Екатерина
+2 SURN Абзалова
+1 NAME Еманжелинск
+1 SEX F
+1 BIRT
+2 DATE 28 NOV 1988
+1 FAMC @F1058170@
+1 FAMS @F1403980@
+1 OBJE @O467609@
+0 @I380285@ INDI
+1 NAME Андрей /Грунский/
+2 GIVN Андрей
+2 SURN Грунский
+1 NAME Набережные Челны
+1 SEX M
+1 BIRT
+2 DATE 18 SEP 1976
+1 FAMC @F1058170@
+1 FAMS @F1200162@
+1 OBJE @O380285@
+0 @I138444@ INDI
+1 NAME Александр /Штабель/
+2 GIVN Александр
+2 SURN Штабель
+1 NAME Еманжелинск
+1 SEX M
+1 BIRT
+2 DATE 1 OCT 1923
+1 DEAT
+2 DATE 27 FEB 2024
+1 FAMC @F1188284@
+1 FAMS @F1148700@
+1 NOTE В очерке Александра Нахтигаля «Мой отец» его отец вспоминал товарища по шахте № 19 в Еманжелинске: «лесогоном у нас был Александр Штабель». 3 ноября 2026 года правнук Александра подтвердил, что в очерке упомянут его прадед Александр Штабель, муж Линды Циммер.
+2 CONT «Урала немецкий характер», т. 1, с. 91: https://www.levluzin.ru/wp-content/uploads/Урала-немецкий-характер-1-том.pdf#page=90
+1 OBJE @O138444@
+0 @I993920@ INDI
+1 NAME Линда /Циммер/
+2 GIVN Линда
+2 SURN Циммер
+1 NAME Еманжелинск
+1 SEX F
+1 BIRT
+2 DATE 9 SEP 1930
+1 DEAT
+2 DATE 20 APR 2008
+1 FAMC @F1151183@
+1 FAMS @F1148700@
+1 NOTE Из Ростова на Дону
+2 CONT Была коммунистом
+2 CONT
+2 CONT В наградных записях Челябинского областного архива указана как Линда Валентиновна Штабель. К награждению Медалью материнства II степени относятся решение от 31 января 1961 года и указ от 9 марта 1961 года.
+2 CONT Работала в Еманжелинской городской больнице. Решением № 461 от 14 октября 1980 года награждена медалью «Ветеран труда». Архивный шифр этой записи — ф. Р-274, оп. 15, д. 106, л. 18.
+2 CONT Наградные карточки областного архива: https://dbases.archive74.ru/worker?WorkerFilter%5Bname1%5D=%D0%A8%D1%82%D0%B0%D0%B1%D0%B5%D0%BB%D1%8C&WorkerFilter%5Bname2%5D=%D0%9B%D0%B8%D0%BD%D0%B4%D0%B0
+1 OBJE @O993920@
+0 @I921071@ INDI
+1 NAME Отто /Штабель/
+2 GIVN Отто
+2 SURN Штабель
+1 SEX M
+1 BIRT
+2 DATE 10 JAN 1951
+1 FAMC @F1148700@
+1 FAMS @F1921974@
+1 OBJE @O921071@
+0 @I1046598@ INDI
+1 NAME Наталия /Кочнева/
+2 GIVN Наталия
+2 SURN Кочнева
+1 SEX F
+1 BIRT
+2 DATE 14 OCT 1959
+1 FAMC @F1148700@
+1 FAMS @F1250017@
+1 OBJE @O1046598@
+0 @I125113@ INDI
+1 NAME Юрий /Кочнев/
+2 GIVN Юрий
+2 SURN Кочнев
+1 SEX M
+1 BIRT
+2 DATE 1 OCT 1960
+1 FAMC @F1709151@
+1 FAMS @F1250017@
+1 OBJE @O125113@
+0 @I287192@ INDI
+1 NAME Света /Конева/
+2 GIVN Света
+2 SURN Конева
+1 NAME Еманжелинск
+1 SEX F
+1 BIRT
+2 DATE 16 FEB 1996
+1 FAMC @F1250017@
+1 FAMS @F2076585@
+1 OBJE @O287192@
+0 @I587058@ INDI
+1 NAME Кирилл /Конева/
+2 GIVN Кирилл
+2 SURN Конева
+1 SEX M
+1 BIRT
+2 DATE 20 JUL 1996
+1 FAMC @F1796095@
+1 FAMS @F2076585@
+1 OBJE @O587058@
+0 @I841561@ INDI
+1 NAME Алёна /Конева/
+2 GIVN Алёна
+2 SURN Конева
+1 SEX F
+1 BIRT
+2 DATE 30 JUN 2022
+1 FAMC @F2076585@
+1 OBJE @O841561@
+0 @I904040@ INDI
+1 NAME Александр /Кочнев/
+2 GIVN Александр
+2 SURN Кочнев
+1 NAME Зауральск
+1 SEX F
+1 BIRT
+2 DATE 28 NOV 1984
+1 FAMC @F1250017@
+1 FAMS @F1201038@
+1 OBJE @O904040@
+0 @I719478@ INDI
+1 NAME Виталий /Кочнев/
+2 GIVN Виталий
+2 SURN Кочнев
+1 NAME Зауральск
+1 SEX M
+1 BIRT
+2 DATE 24 JUL 1986
+1 FAMC @F1250017@
+1 OBJE @O719478@
+0 @I288307@ INDI
+1 NAME Николай /Кочнев/
+2 GIVN Николай
+2 SURN Кочнев
+1 SEX M
+1 BIRT
+2 DATE 20 MAY 1999
+1 FAMC @F1250017@
+1 FAMS @F1855223@
+1 OBJE @O288307@
+0 @I331997@ INDI
+1 NAME Антонина /Золотухина/
+2 GIVN Антонина
+2 SURN Золотухина
+1 SEX F
+1 BIRT
+2 DATE 20 OCT 2000
+1 FAMC @F1250017@
+1 FAMS @F1967362@
+1 OBJE @O331997@
+0 @I677892@ INDI
+1 NAME Анна /Конева/
+2 GIVN Анна
+2 SURN Конева
+1 NAME Еманжелинск
+1 SEX F
+1 BIRT
+2 DATE 1 JUN 2017
+1 FAMC @F2076585@
+1 OBJE @O677892@
+0 @I457592@ INDI
+1 NAME Дмитрий /Золотухин/
+2 GIVN Дмитрий
+2 SURN Золотухин
+1 SEX M
+1 FAMS @F1967362@
+1 OBJE @O457592@
+0 @I716697@ INDI
+1 NAME Василиса /Золотухина/
+2 GIVN Василиса
+2 SURN Золотухина
+1 SEX F
+1 FAMC @F1967362@
+0 @I129447@ INDI
+1 NAME Юлия /Кочнева/
+2 GIVN Юлия
+2 SURN Кочнева
+1 SEX F
+1 BIRT
+2 DATE
+3 PHRASE 0 / 10 / 12
+1 FAMS @F1855223@
+1 OBJE @O129447@
+0 @I357476@ INDI
+1 NAME Наталья /Кочнева/
+2 GIVN Наталья
+2 SURN Кочнева
+1 SEX F
+1 BIRT
+2 DATE 19 JAN 1984
+1 FAMS @F1201038@
+0 @I448484@ INDI
+1 NAME Рустам /Абзалов/
+2 GIVN Рустам
+2 SURN Абзалов
+1 SEX M
+1 BIRT
+2 DATE 11 OCT 1983
+1 FAMS @F1403980@
+0 @I408909@ INDI
+1 NAME Роман /Абзалов/
+2 GIVN Роман
+2 SURN Абзалов
+1 SEX M
+1 BIRT
+2 DATE 24 OCT 2009
+1 FAMC @F1403980@
+1 OBJE @O408909@
+0 @I1017966@ INDI
+1 NAME Виктория /Абзалова/
+2 GIVN Виктория
+2 SURN Абзалова
+1 SEX F
+1 BIRT
+2 DATE 23 AUG 2017
+1 FAMC @F1403980@
+1 OBJE @O1017966@
+0 @I202694@ INDI
+1 NAME Татьяна /Штабель/
+2 GIVN Татьяна
+2 SURN Штабель
+1 SEX F
+1 BIRT
+2 DATE 4 FEB 1951
+1 DEAT
+2 DATE 22 DEC 2024
+1 FAMC @F1778159@
+1 FAMS @F1921974@
+1 OBJE @O202694@
+0 @I502658@ INDI
+1 NAME Алексей /Ростилов/
+2 GIVN Алексей
+2 SURN Ростилов
+1 SEX M
+1 BIRT
+2 DATE 1934
+1 FAMC @F1555493@
+1 FAMS @F1276174@
+1 NOTE Где в 2019 умер
+0 @I365743@ INDI
+1 NAME Света
+2 GIVN Света
+1 SEX F
+1 FAMC @F1196544@
+1 FAMS @F1276174@
+0 @I860769@ INDI
+1 NAME Лариса /Тарасова/
+2 GIVN Лариса
+2 SURN Тарасова
+1 SEX F
+1 FAMC @F1276174@
+1 FAMS @F1706997@
+1 OBJE @O860769@
+0 @I16036@ INDI
+1 NAME /Ростилов/
+2 SURN Ростилов
+1 SEX M
+1 FAMC @F1276174@
+0 @I126644@ INDI
+1 NAME Олег /Тарасов/
+2 GIVN Олег
+2 SURN Тарасов
+1 SEX M
+1 FAMS @F1706997@
+0 @I848581@ INDI
+1 NAME Антон /Тарасов/
+2 GIVN Антон
+2 SURN Тарасов
+1 SEX M
+1 BIRT
+2 DATE 19 JUL 1981
+1 FAMC @F1706997@
+1 FAMS @F2057997@
+0 @I580029@ INDI
+1 NAME Анна /Тарасова/
+2 GIVN Анна
+2 SURN Тарасова
+1 SEX F
+1 FAMC @F1706997@
+1 FAMS @F1370472@
+1 OBJE @O580029@
+0 @I89326@ INDI
+1 NAME Ксения /Тарасова/
+2 GIVN Ксения
+2 SURN Тарасова
+1 SEX F
+1 BIRT
+2 DATE 25 OCT 1984
+1 FAMC @F1311046@
+1 FAMS @F2057997@
+0 @I530153@ INDI
+1 NAME Агата /Тарасова/
+2 GIVN Агата
+2 SURN Тарасова
+1 SEX F
+1 BIRT
+2 DATE 21 FEB 2013
+1 FAMC @F2057997@
+0 @I494383@ INDI
+1 NAME Алиса /Тарасова/
+2 GIVN Алиса
+2 SURN Тарасова
+1 SEX F
+1 BIRT
+2 DATE 10 APR 2011
+1 FAMC @F2057997@
+0 @I694583@ INDI
+1 NAME Дарья /Кочнева/
+2 GIVN Дарья
+2 SURN Кочнева
+1 SEX F
+1 BIRT
+2 DATE 9 MAR 2012
+1 FAMC @F1201038@
+0 @I204266@ INDI
+1 NAME Алексей /Кочнев/
+2 GIVN Алексей
+2 SURN Кочнев
+1 SEX M
+1 BIRT
+2 DATE 11 MAY 2014
+1 FAMC @F1201038@
+0 @I611250@ INDI
+1 NAME Виктор /Конев/
+2 GIVN Виктор
+2 SURN Конев
+1 SEX M
+1 FAMS @F1796095@
+1 OBJE @O611250@
+0 @I37721@ INDI
+1 NAME Елена /Конева/
+2 GIVN Елена
+2 SURN Конева
+1 SEX F
+1 FAMS @F1796095@
+0 @I865049@ INDI
+1 NAME Михаил /Конев/
+2 GIVN Михаил
+2 SURN Конев
+1 NAME Еманжелинск
+1 SEX M
+1 FAMC @F1796095@
+1 FAMS @F1908860@
+0 @I173081@ INDI
+1 NAME Иван /Конев/
+2 GIVN Иван
+2 SURN Конев
+1 NAME Еманжелинск
+1 SEX M
+1 FAMC @F1796095@
+1 FAMS @F1169775@
+0 @I860285@ INDI
+1 NAME Ксения
+2 GIVN Ксения
+1 NAME Зауральск
+1 SEX F
+1 FAMC @F1796095@
+0 @I167523@ INDI
+1 NAME Ирина
+2 GIVN Ирина
+1 SEX F
+1 FAMS @F1908860@
+1 NOTE Депутат в Еманжелинске
+0 @I233971@ INDI
+1 NAME Галина /Першина/
+2 GIVN Галина
+2 SURN Першина
+1 SEX F
+1 BIRT
+2 DATE 30 JUN 1949
+1 FAMC @F1148700@
+1 FAMS @F1491765@
+1 OBJE @O233971@
+0 @I369885@ INDI
+1 NAME Александр /Штабель/
+2 GIVN Александр
+2 SURN Штабель
+1 SEX M
+1 BIRT
+2 DATE 7 APR 1955
+1 FAMC @F1148700@
+1 FAMS @F1919150@
+1 OBJE @O369885@
+0 @I752678@ INDI
+1 NAME Татьяна
+2 GIVN Татьяна
+1 SEX F
+1 FAMS @F1919150@
+0 @I564423@ INDI
+1 NAME Владимир /Штабель/
+2 GIVN Владимир
+2 SURN Штабель
+1 NAME Челябинск
+1 SEX M
+1 FAMC @F1919150@
+1 OBJE @O564423@
+0 @I831874@ INDI
+1 NAME Александр /Штабель/
+2 GIVN Александр
+2 SURN Штабель
+1 NAME Еманжелинск
+1 SEX M
+1 FAMC @F1919150@
+1 FAMS @F1554597@
+1 NOTE Мебельный магазин
+1 OBJE @O831874@
+0 @I42539@ INDI
+1 NAME Екатерина /Степанова/
+2 GIVN Екатерина
+2 SURN Степанова
+1 SEX F
+1 FAMS @F1554597@
+1 OBJE @O42539@
+0 @I12790@ INDI
+1 NAME Михаил /Штабель/
+2 GIVN Михаил
+2 SURN Штабель
+1 SEX M
+1 FAMC @F1554597@
+0 @I151738@ INDI
+1 NAME Валентин /Циммер/
+2 GIVN Валентин
+2 SURN Циммер
+1 SEX M
+1 BIRT
+2 DATE 19 JUL 1904
+1 DEAT
+2 DATE 9 JAN 1985
+1 FAMC @F1078516@
+1 FAMS @F1151183@
+1 NOTE Был бухгалтером
+1 OBJE @O151738@
+0 @I46511@ INDI
+1 NAME Альвина /Кляйншмидт/
+2 GIVN Альвина
+2 SURN Кляйншмидт
+1 SEX F
+1 BIRT
+2 DATE 11 SEP 1906
+1 DEAT
+2 DATE 7 AUG 1987
+1 FAMC @F1562611@
+1 FAMS @F1151183@
+1 OBJE @O46511@
+0 @I769309@ INDI
+1 NAME Яков /Штабель/
+2 GIVN Яков
+2 SURN Штабель
+1 SEX M
+1 BIRT
+2 DATE 1885
+1 DEAT
+2 DATE 1932
+1 FAMC @F1441887@
+1 FAMS @F1188284@
+0 @I190829@ INDI
+1 NAME Екатерина /Бауэр/
+2 GIVN Екатерина
+2 SURN Бауэр
+1 SEX F
+1 BIRT
+2 DATE 1886
+1 DEAT
+2 DATE 1959
+1 FAMC @F1312324@
+1 FAMS @F1188284@
+1 OBJE @O190829@
+0 @I37681@ INDI
+1 NAME Елена /Маркелова/
+2 GIVN Елена
+2 SURN Маркелова
+1 SEX F
+1 BIRT
+2 DATE 11 JUN 1975
+1 FAMC @F1921974@
+1 FAMS @F1781260@
+1 OBJE @O37681@
+0 @I780340@ INDI
+1 NAME Юлия /Штабель/
+2 GIVN Юлия
+2 SURN Штабель
+1 SEX F
+1 BIRT
+2 DATE 3 JUN 1978
+1 FAMC @F1921974@
+1 FAMS @F1559302@
+1 FAMS @F1195591@
+1 OBJE @O780340@
+0 @I368327@ INDI
+1 NAME Михаил /Маркелов/
+2 GIVN Михаил
+2 SURN Маркелов
+1 SEX M
+1 BIRT
+2 DATE 8 AUG 1975
+1 FAMS @F1781260@
+1 OBJE @O368327@
+0 @I913839@ INDI
+1 NAME Анна /Маркелова/
+2 GIVN Анна
+2 SURN Маркелова
+1 SEX F
+1 BIRT
+2 DATE 7 AUG 2001
+1 FAMC @F1781260@
+1 OBJE @O913839@
+0 @I645822@ INDI
+1 NAME Лев /Маркелов/
+2 GIVN Лев
+2 SURN Маркелов
+1 SEX M
+1 BIRT
+2 DATE 15 JUN 2007
+1 FAMC @F1781260@
+1 OBJE @O645822@
+0 @I859422@ INDI
+1 NAME Антон /Шегуров/
+2 GIVN Антон
+2 SURN Шегуров
+1 SEX M
+1 BIRT
+2 DATE 19 APR 1978
+1 FAMS @F1559302@
+0 @I237507@ INDI
+1 NAME Дмитрий /Слепнев/
+2 GIVN Дмитрий
+2 SURN Слепнев
+1 SEX M
+1 BIRT
+2 DATE 11 MAY 1972
+1 FAMS @F1195591@
+0 @I476920@ INDI
+1 NAME Елизавета /Штабель/
+2 GIVN Елизавета
+2 SURN Штабель
+1 SEX F
+1 BIRT
+2 DATE 21 APR 2009
+1 FAMC @F1559302@
+1 OBJE @O476920@
+0 @I938269@ INDI
+1 NAME Ольга
+2 GIVN Ольга
+1 NAME Узнал из excel древа Штабелей
+1 SEX F
+1 BIRT
+2 DATE 1928
+1 DEAT
+2 DATE 1932
+1 FAMC @F1188284@
+0 @I866217@ INDI
+1 NAME Шарлотта /Штабель/
+2 GIVN Шарлотта
+2 SURN Штабель
+1 NAME Узнал из excel древа Штабелей
+1 SEX F
+1 BIRT
+2 DATE 1912
+1 DEAT
+2 DATE 1971
+1 FAMC @F1188284@
+1 FAMS @F1725273@
+1 NOTE Есть ли связь с их детьми?
+2 CONT
+2 CONT остались в кемерово
+2 CONT
+1 OBJE @O866217@
+0 @I978025@ INDI
+1 NAME Фридрих /Кляйншмидт/
+2 GIVN Фридрих
+2 SURN Кляйншмидт
+1 SEX M
+1 BIRT
+2 DATE 1876
+1 DEAT
+2 DATE 1946
+1 FAMS @F1562611@
+0 @I908757@ INDI
+1 NAME Полина /Кляйншмидт/
+2 GIVN Полина
+2 SURN Кляйншмидт
+1 SEX F
+1 BIRT
+2 DATE 1886
+1 DEAT
+2 DATE 1946
+1 FAMC @F1961899@
+1 FAMS @F1562611@
+1 NOTE Смотрела за детьми Саши и Линды
+0 @I710416@ INDI
+1 NAME Николай /Кляйншмидт/
+2 GIVN Николай
+2 SURN Кляйншмидт
+1 SEX M
+1 BIRT
+2 DATE 1912
+1 DEAT
+2 DATE 1989
+1 FAMC @F1562611@
+1 FAMS @F1753702@
+0 @I535383@ INDI
+1 NAME Валентин /Циммер/
+2 GIVN Валентин
+2 SURN Циммер
+1 NAME Обновлено 01.01.2026
+1 SEX M
+1 DEAT
+2 DATE 1925
+1 FAMS @F1078516@
+1 NOTE Информация из excel древа Штабелей
+0 @I219903@ INDI
+1 NAME Екатерина /Пельц/
+2 GIVN Екатерина
+2 SURN Пельц
+1 NAME Обновлено 01.01.2026
+1 SEX F
+1 DEAT
+2 DATE 1941
+1 FAMS @F1078516@
+1 NOTE Информация из excel древа Штабелей
+0 @I924495@ INDI
+1 NAME Отто
+2 GIVN Отто
+1 NAME Узнал из excel древа Штабелей
+1 SEX M
+1 DEAT
+2 DATE 1937
+1 FAMC @F1078516@
+0 @I306438@ INDI
+1 NAME Евгений
+2 GIVN Евгений
+1 SEX M
+1 FAMC @F1078516@
+0 @I517091@ INDI
+1 NAME Владимир
+2 GIVN Владимир
+1 NAME Узнал из excel древа Штабелей
+1 SEX M
+1 FAMC @F1078516@
+1 FAMS @F1624264@
+1 NOTE Узнал о количестве детей из excel
+0 @I326343@ INDI
+1 NAME Андрей
+2 GIVN Андрей
+1 SEX M
+1 FAMC @F1078516@
+1 FAMS @F1797868@
+0 @I545381@ INDI
+1 NAME Эля
+2 GIVN Эля
+1 NAME Узнал из excel древа Штабелей
+1 SEX F
+1 FAMC @F1078516@
+1 FAMS @F1235892@
+1 NOTE Вроде дядя Отто упоминал о ней из своих детских воспоминаний о Киргизии
+0 @I104101@ INDI
+1 SEX F
+1 FAMS @F1797868@
+0 @I302747@ INDI
+1 NAME Рантье
+2 GIVN Рантье
+1 SEX U
+1 FAMC @F1797868@
+0 @I929413@ INDI
+1 NAME Рита
+2 GIVN Рита
+1 SEX F
+1 FAMC @F1797868@
+0 @I696472@ INDI
+1 NAME Вера /Кляйншмидт/
+2 GIVN Вера
+2 SURN Кляйншмидт
+1 SEX F
+1 BIRT
+2 DATE 1912
+1 DEAT
+2 DATE 2001
+1 FAMC @F1562611@
+1 FAMS @F1672556@
+1 NOTE Тетя Берта
+2 CONT
+0 @I716102@ INDI
+1 NAME Матильда /Петровна/
+2 GIVN Матильда
+2 SURN Петровна
+1 SEX F
+1 BIRT
+2 DATE 1911
+1 DEAT
+2 DATE 1989
+1 FAMS @F1753702@
+0 @I215185@ INDI
+1 NAME Лида
+2 GIVN Лида
+1 SEX F
+1 BIRT
+2 DATE 1940
+1 FAMC @F1753702@
+1 FAMS @F1374300@
+0 @I645003@ INDI
+1 NAME Людмилла /Монич/
+2 GIVN Людмилла
+2 SURN Монич
+1 SEX F
+1 BIRT
+2 DATE 1950
+1 FAMC @F1753702@
+1 FAMS @F1567533@
+0 @I144811@ INDI
+1 NAME Виктор /Монич/
+2 GIVN Виктор
+2 SURN Монич
+1 SEX M
+1 BIRT
+2 DATE 1946
+1 FAMS @F1567533@
+1 NOTE Тот дяденька на улице
+0 @I383721@ INDI
+1 NAME Лена /Иванова/
+2 GIVN Лена
+2 SURN Иванова
+1 SEX F
+1 BIRT
+2 DATE 22 DEC 1970
+1 FAMC @F1567533@
+1 FAMS @F1797277@
+1 OBJE @O383721@
+0 @I606092@ INDI
+1 NAME Сергей /Монич/
+2 GIVN Сергей
+2 SURN Монич
+1 NAME Обновлено 01.01.2026
+1 SEX M
+1 BIRT
+2 DATE 21 NOV 1974
+1 FAMC @F1567533@
+1 FAMS @F1986679@
+1 NOTE Есть вк
+1 OBJE @O606092@
+0 @I1020698@ INDI
+1 NAME Наталья
+2 GIVN Наталья
+1 NAME Обновлено 01.01.2026
+1 SEX F
+1 BIRT
+2 DATE 1973
+1 FAMS @F1986679@
+0 @I540077@ INDI
+1 NAME Дмитрий /Монич/
+2 GIVN Дмитрий
+2 SURN Монич
+1 NAME Обновлено 01.01.2026
+1 SEX M
+1 BIRT
+2 DATE 1999
+1 FAMC @F1986679@
+0 @I1010003@ INDI
+1 NAME Александр /Иванов/
+2 GIVN Александр
+2 SURN Иванов
+1 SEX M
+1 BIRT
+2 DATE 20 JUN 1971
+1 FAMS @F1797277@
+1 OBJE @O1010003@
+0 @I551929@ INDI
+1 NAME Мария /Конева/
+2 GIVN Мария
+2 SURN Конева
+1 SEX F
+1 FAMC @F1908860@
+0 @I738735@ INDI
+1 NAME Иван /Конев/
+2 GIVN Иван
+2 SURN Конев
+1 SEX M
+1 FAMC @F1908860@
+0 @I794174@ INDI
+1 NAME Арсений /Конев/
+2 GIVN Арсений
+2 SURN Конев
+1 SEX M
+1 FAMC @F1908860@
+0 @I24205@ INDI
+1 NAME Анастасия
+2 GIVN Анастасия
+1 SEX F
+1 FAMS @F1169775@
+0 @I200011@ INDI
+1 NAME Ксения /Конева/
+2 GIVN Ксения
+2 SURN Конева
+1 SEX F
+1 FAMC @F1169775@
+0 @I408881@ INDI
+1 NAME Николай /Конев/
+2 GIVN Николай
+2 SURN Конев
+1 SEX M
+1 FAMC @F1169775@
+0 @I443703@ INDI
+1 NAME Даниил /Конев/
+2 GIVN Даниил
+2 SURN Конев
+1 SEX M
+1 FAMC @F1169775@
+0 @I365806@ INDI
+1 NAME Андрей /Грунский/
+2 GIVN Андрей
+2 SURN Грунский
+1 SEX M
+1 BIRT
+2 DATE 30 SEP 1924
+1 DEAT
+2 DATE 12 FEB 2019
+1 FAMC @F1671941@
+1 FAMS @F1131916@
+1 NOTE Попал в Концлагерь во время войны
+2 CONT Далее из Германии в польшу. Из Польши на Урал.
+2 CONT Работал на 19а в шахту
+1 OBJE @O365806@
+0 @I18149@ INDI
+1 NAME Мария /Грунская/
+2 GIVN Мария
+2 SURN Грунская
+1 SEX F
+1 BIRT
+2 DATE 30 MAY 1926
+1 DEAT
+2 DATE 7 APR 2005
+1 FAMC @F1691072@
+1 FAMS @F1131916@
+1 NOTE Работалп на шах е
+1 OBJE @O18149@
+0 @I1011583@ INDI
+1 NAME Галина /Бондарь/
+2 GIVN Галина
+2 SURN Бондарь
+1 SEX F
+1 BIRT
+2 DATE 5 JAN 1950
+1 FAMC @F1131916@
+1 FAMS @F1593315@
+1 OBJE @O1011583@
+0 @I405818@ INDI
+1 NAME Сергей
+2 GIVN Сергей
+1 SEX M
+1 FAMS @F1593315@
+1 OBJE @O405818@
+0 @I1042726@ INDI
+1 NAME Света /Потапова/
+2 GIVN Света
+2 SURN Потапова
+1 SEX F
+1 FAMC @F1593315@
+1 FAMS @F1808920@
+1 OBJE @O1042726@
+0 @I472017@ INDI
+1 NAME Иван /Караваев/
+2 GIVN Иван
+2 SURN Караваев
+1 SEX M
+1 BIRT
+2 DATE 16 OCT 1890
+1 DEAT
+2 DATE 1943
+1 FAMS @F1691072@
+1 NOTE Казак
+0 @I487378@ INDI
+1 NAME Наталия /Атцина/
+2 GIVN Наталия
+2 SURN Атцина
+1 SEX F
+1 BIRT
+2 DATE 1892
+1 DEAT
+2 DATE 1963
+1 FAMC @F1238801@
+1 FAMS @F1691072@
+1 OBJE @O487378@
+0 @I279878@ INDI
+1 NAME Владимир /Грунский/
+2 GIVN Владимир
+2 SURN Грунский
+1 SEX M
+1 BIRT
+2 DATE 2 OCT 1948
+1 DEAT
+2 DATE 2 DEC 1992
+1 FAMC @F1131916@
+1 FAMS @F1218069@
+1 FAMS @F1900448@
+1 NOTE Служил на чукотке
+2 CONT Вел кружок по фотографии
+1 OBJE @O279878@
+0 @I316165@ INDI
+1 NAME Николай /Потапова/
+2 GIVN Николай
+2 SURN Потапова
+1 SEX M
+1 FAMS @F1808920@
+1 OBJE @O316165@
+0 @I718874@ INDI
+1 NAME Кристина /Пятков/
+2 GIVN Кристина
+2 SURN Пятков
+1 NAME Челябинск
+1 SEX F
+1 BIRT
+2 DATE 27 MAY 1994
+1 FAMC @F1808920@
+1 FAMS @F1266960@
+1 NOTE Фельшер в кабинете Кардиограммы
+1 OBJE @O718874@
+0 @I630184@ INDI
+1 NAME Антон /Пятков/
+2 GIVN Антон
+2 SURN Пятков
+1 NAME Челябинск
+1 SEX M
+1 FAMC @F1061312@
+1 FAMS @F1266960@
+1 NOTE ГИБДД ГАИ
+1 OBJE @O630184@
+0 @I881215@ INDI
+1 NAME Сергей /Пятков/
+2 GIVN Сергей
+2 SURN Пятков
+1 NAME Челябинск
+1 SEX M
+1 BIRT
+2 DATE 13 JUL 2015
+1 FAMC @F1266960@
+1 OBJE @O881215@
+0 @I1030621@ INDI
+1 NAME Андрей /Пятков/
+2 GIVN Андрей
+2 SURN Пятков
+1 SEX M
+1 BIRT
+2 DATE 8 MAY 2019
+1 FAMC @F1266960@
+1 OBJE @O1030621@
+0 @I54122@ INDI
+1 NAME Сергей /Бондарь/
+2 GIVN Сергей
+2 SURN Бондарь
+1 SEX M
+1 FAMC @F1593315@
+1 OBJE @O54122@
+0 @I104973@ INDI
+1 NAME Лена /Грунская/
+2 GIVN Лена
+2 SURN Грунская
+1 SEX F
+1 FAMS @F1200162@
+1 OBJE @O104973@
+0 @I1030488@ INDI
+1 SEX M
+1 FAMS @F1238801@
+0 @I1037935@ INDI
+1 SEX F
+1 FAMS @F1238801@
+0 @I686581@ INDI
+1 NAME Лена
+2 GIVN Лена
+1 SEX F
+1 FAMC @F1686540@
+1 FAMS @F1218069@
+0 @I92724@ INDI
+1 SEX M
+1 FAMS @F1686540@
+0 @I49996@ INDI
+1 SEX F
+1 FAMS @F1686540@
+0 @I375691@ INDI
+1 NAME Златоуст
+1 SEX F
+1 FAMC @F1686540@
+0 @I88843@ INDI
+1 NAME Вера /Караваева/
+2 GIVN Вера
+2 SURN Караваева
+1 SEX F
+1 FAMC @F1691072@
+1 FAMS @F1716581@
+1 OBJE @O88843@
+0 @I249847@ INDI
+1 NAME Анастасия /Караваева/
+2 GIVN Анастасия
+2 SURN Караваева
+1 SEX F
+1 FAMC @F1691072@
+1 FAMS @F2056476@
+1 OBJE @O249847@
+0 @I493743@ INDI
+1 NAME Венеамин /Лущиков/
+2 GIVN Венеамин
+2 SURN Лущиков
+1 SEX M
+1 FAMS @F1716581@
+1 OBJE @O493743@
+0 @I277725@ INDI
+1 NAME Анатолий /Лущиков/
+2 GIVN Анатолий
+2 SURN Лущиков
+1 SEX M
+1 FAMC @F1716581@
+1 OBJE @O277725@
+0 @I334919@ INDI
+1 NAME Люба /Караваева/
+2 GIVN Люба
+2 SURN Караваева
+1 SEX F
+1 BIRT
+2 DATE 13 JUL 1958
+1 FAMC @F1716581@
+1 NOTE Есть в одноклассниках
+1 OBJE @O334919@
+0 @I380831@ INDI
+1 SEX M
+1 FAMS @F2056476@
+0 @I1040572@ INDI
+1 NAME Владимир
+2 GIVN Владимир
+1 SEX M
+1 FAMC @F2056476@
+0 @I708872@ INDI
+1 NAME Нюра /Караваева/
+2 GIVN Нюра
+2 SURN Караваева
+1 SEX F
+1 FAMC @F1691072@
+1 FAMS @F1386483@
+1 OBJE @O708872@
+0 @I614348@ INDI
+1 NAME Елизавета /Вольхина/
+2 GIVN Елизавета
+2 SURN Вольхина
+1 SEX F
+1 BIRT
+2 DATE 1922
+1 DEAT
+2 DATE 1998
+1 FAMC @F1691072@
+1 FAMS @F1280316@
+1 OBJE @O614348@
+0 @I497503@ INDI
+1 NAME Михаил /Караваев/
+2 GIVN Михаил
+2 SURN Караваев
+1 NAME Еманжелинскш
+1 SEX M
+1 FAMC @F1691072@
+1 FAMS @F1872194@
+1 NOTE Работал на Мраморном в Коелге
+1 OBJE @O497503@
+0 @I43140@ INDI
+1 SEX M
+1 FAMS @F1280316@
+0 @I14295@ INDI
+1 NAME Виталик /Вольхин/
+2 GIVN Виталик
+2 SURN Вольхин
+1 SEX M
+1 FAMC @F1280316@
+1 OBJE @O14295@
+0 @I823229@ INDI
+1 NAME /Вольхин/
+2 SURN Вольхин
+1 SEX M
+1 FAMC @F1280316@
+1 OBJE @O823229@
+0 @I480240@ INDI
+1 NAME Наум /Грунский/
+2 GIVN Наум
+2 SURN Грунский
+1 SEX M
+1 FAMC @F1085129@
+1 FAMS @F1671941@
+1 OBJE @O480240@
+0 @I553228@ INDI
+1 SEX F
+1 FAMS @F1671941@
+1 OBJE @O553228@
+0 @I697940@ INDI
+1 NAME Фёдор /Грунский/
+2 GIVN Фёдор
+2 SURN Грунский
+1 SEX M
+1 FAMC @F1671941@
+1 FAMS @F1565659@
+1 OBJE @O697940@
+0 @I421078@ INDI
+1 NAME Нюра /Грунская/
+2 GIVN Нюра
+2 SURN Грунская
+1 SEX F
+1 FAMC @F1671941@
+1 OBJE @O421078@
+0 @I234768@ INDI
+1 SEX F
+1 FAMS @F1565659@
+0 @I471447@ INDI
+1 NAME Инна /Грунская/
+2 GIVN Инна
+2 SURN Грунская
+1 SEX F
+1 FAMC @F1565659@
+1 FAMS @F2077827@
+1 OBJE @O471447@
+0 @I236251@ INDI
+1 NAME Николай /Грунский/
+2 GIVN Николай
+2 SURN Грунский
+1 SEX M
+1 FAMC @F1565659@
+0 @I415578@ INDI
+1 NAME Зоя /Вольхина/
+2 GIVN Зоя
+2 SURN Вольхина
+1 NAME Посёлок Михайловка, Золотое в Украине
+1 SEX F
+1 BIRT
+2 DATE 1945
+1 FAMC @F1280316@
+1 FAMS @F1988428@
+1 NOTE Работала водителем в автобусе
+0 @I574888@ INDI
+1 SEX M
+1 FAMS @F1085129@
+0 @I524928@ INDI
+1 SEX F
+1 FAMS @F1085129@
+0 @I906944@ INDI
+1 SEX M
+1 FAMC @F1085129@
+1 FAMS @F1312073@
+0 @I159174@ INDI
+1 SEX F
+1 FAMS @F1312073@
+0 @I898251@ INDI
+1 NAME Валентина /Шусь/
+2 GIVN Валентина
+2 SURN Шусь
+1 SEX F
+1 FAMC @F1312073@
+1 FAMS @F1716650@
+1 OBJE @O898251@
+0 @I1012205@ INDI
+1 NAME Петр /Шусь/
+2 GIVN Петр
+2 SURN Шусь
+1 SEX M
+1 FAMS @F1716650@
+1 NOTE Он увидел фото Владимира и нашел их, осознали, что это двоюродная сестра
+1 OBJE @O1012205@
+0 @I364863@ INDI
+1 SEX M
+1 FAMC @F1716650@
+1 NOTE Был дальнобойщиком, возил медейинское оборудование. Убили
+0 @I804189@ INDI
+1 NAME Борис /Шусь/
+2 GIVN Борис
+2 SURN Шусь
+1 SEX M
+1 BIRT
+2 DATE 1947
+1 FAMC @F1716650@
+0 @I866039@ INDI
+1 NAME /Шусь/
+2 SURN Шусь
+1 SEX M
+1 FAMC @F1716650@
+0 @I178491@ INDI
+1 NAME /Шусь/
+2 SURN Шусь
+1 SEX F
+1 FAMC @F1716650@
+1 FAMS @F1518866@
+0 @I88915@ INDI
+1 SEX M
+1 FAMS @F1518866@
+0 @I674169@ INDI
+1 NAME Копейск
+1 SEX M
+1 FAMC @F1518866@
+0 @I460384@ INDI
+1 NAME /Вольхин/
+2 SURN Вольхин
+1 NAME Украина
+1 SEX M
+1 FAMS @F1988428@
+0 @I608146@ INDI
+1 NAME /Вольхина/
+2 SURN Вольхина
+1 NAME Украина
+1 SEX F
+1 FAMC @F1988428@
+1 OBJE @O608146@
+0 @I450233@ INDI
+1 NAME /Вольхин/
+2 SURN Вольхин
+1 NAME Донецк
+1 SEX M
+1 FAMC @F1988428@
+1 OBJE @O450233@
+0 @I169064@ INDI
+1 NAME Валентина
+2 GIVN Валентина
+1 SEX F
+1 FAMS @F1900448@
+1 OBJE @O169064@
+0 @I446443@ INDI
+1 SEX M
+1 FAMS @F1386483@
+1 OBJE @O446443@
+0 @I926178@ INDI
+1 SEX F
+1 FAMC @F1386483@
+0 @I839495@ INDI
+1 SEX M
+1 FAMC @F1386483@
+0 @I1025926@ INDI
+1 SEX M
+1 FAMC @F1386483@
+0 @I768838@ INDI
+1 NAME Николай
+2 GIVN Николай
+1 SEX M
+1 FAMS @F1778159@
+1 OBJE @O768838@
+0 @I393656@ INDI
+1 NAME Людмила /Калинина/
+2 GIVN Людмила
+2 SURN Калинина
+1 SEX F
+1 FAMS @F1778159@
+1 OBJE @O393656@
+0 @I211565@ INDI
+1 SEX M
+1 FAMS @F2077827@
+0 @I811902@ INDI
+1 SEX M
+1 FAMC @F2077827@
+0 @I314126@ INDI
+1 SEX F
+1 FAMS @F1872194@
+0 @I1041778@ INDI
+1 NAME Татьяна /Баракова/
+2 GIVN Татьяна
+2 SURN Баракова
+1 SEX F
+1 BIRT
+2 DATE 19 AUG 1958
+1 FAMC @F1872194@
+1 NOTE Есть в одноклассниках
+1 OBJE @O1041778@
+0 @I502232@ INDI
+1 NAME Надежда /Пономарёва/
+2 GIVN Надежда
+2 SURN Пономарёва
+1 SEX F
+1 BIRT
+2 DATE 24 FEB 1961
+1 FAMC @F1872194@
+1 FAMS @F2046583@
+1 NOTE Есть в одноклассниках
+1 OBJE @O502232@
+0 @I208238@ INDI
+1 NAME Алексей /Пономарёв/
+2 GIVN Алексей
+2 SURN Пономарёв
+1 SEX M
+1 FAMS @F2046583@
+1 OBJE @O208238@
+0 @I58258@ INDI
+1 SEX M
+1 FAMS @F1061312@
+0 @I633557@ INDI
+1 NAME Римма /Пяткова/
+2 GIVN Римма
+2 SURN Пяткова
+1 SEX F
+1 FAMS @F1061312@
+1 OBJE @O633557@
+0 @I647195@ INDI
+1 NAME Фарида /Ростилова/
+2 GIVN Фарида
+2 SURN Ростилова
+1 SEX F
+1 FAMS @F2039654@
+0 @I613528@ INDI
+1 NAME Соня /Ростилова/
+2 GIVN Соня
+2 SURN Ростилова
+1 SEX F
+1 BIRT
+2 DATE 17 APR 1999
+1 FAMC @F2039654@
+1 OBJE @O613528@
+0 @I163645@ INDI
+1 NAME Даниил /Ростилов/
+2 GIVN Даниил
+2 SURN Ростилов
+1 SEX M
+1 FAMC @F2039654@
+1 FAMS @F1971517@
+1 OBJE @O163645@
+0 @I980142@ INDI
+1 NAME Даниил /Кочнев/
+2 GIVN Даниил
+2 SURN Кочнев
+1 SEX M
+1 FAMC @F1855223@
+0 @I462821@ INDI
+1 NAME Никита /Грунский/
+2 GIVN Никита
+2 SURN Грунский
+1 SEX M
+1 FAMC @F1200162@
+1 OBJE @O462821@
+0 @I97912@ INDI
+1 NAME Максим /Грунский/
+2 GIVN Максим
+2 SURN Грунский
+1 SEX M
+1 FAMC @F1200162@
+1 OBJE @O97912@
+0 @I762157@ INDI
+1 NAME /Прейс/
+2 SURN Прейс
+1 SEX M
+1 DEAT
+2 DATE 1939
+1 FAMS @F1672556@
+1 NOTE рассказал анекдот на работе и пропал без вести
+0 @I83008@ INDI
+1 NAME Евгений /Прейс/
+2 GIVN Евгений
+2 SURN Прейс
+1 SEX M
+1 BIRT
+2 DATE 6 JUN 1940
+1 FAMC @F1672556@
+1 FAMS @F1632634@
+1 OBJE @O83008@
+0 @I143805@ INDI
+1 NAME Галина /Прейс/
+2 GIVN Галина
+2 SURN Прейс
+1 SEX F
+1 BIRT
+2 DATE 25 FEB 1948
+1 DEAT
+2 DATE 23 MAY 2006
+1 FAMS @F1632634@
+1 OBJE @O143805@
+0 @I669696@ INDI
+1 NAME Александр /Прейс/
+2 GIVN Александр
+2 SURN Прейс
+1 SEX M
+1 FAMC @F1632634@
+1 FAMS @F1310828@
+0 @I518524@ INDI
+1 NAME Анджелла /Прейс/
+2 GIVN Анджелла
+2 SURN Прейс
+1 SEX F
+1 FAMC @F1632634@
+1 FAMS @F1713395@
+1 NOTE Город Мяс
+0 @I649318@ INDI
+1 NAME  Татьяна /Прейс/
+2 GIVN  Татьяна
+2 SURN Прейс
+1 SEX F
+1 FAMS @F1310828@
+0 @I176169@ INDI
+1 NAME Виктор /Кочнев/
+2 GIVN Виктор
+2 SURN Кочнев
+1 SEX M
+1 BIRT
+2 DATE 25 APR 1934
+1 DEAT
+2 DATE 2001
+1 FAMC @F1761142@
+1 FAMS @F1709151@
+1 NOTE Был шофёром
+2 CONT В 1960 из Нижнего Новгорода с женой приехали
+0 @I697808@ INDI
+1 NAME Людмилла /Кочнева/
+2 GIVN Людмилла
+2 SURN Кочнева
+1 SEX F
+1 BIRT
+2 DATE 3 MAR 1936
+1 FAMC @F1558978@
+1 FAMS @F1709151@
+1 NOTE На заводе работала
+0 @I385987@ INDI
+1 NAME Петр /Кочнев/
+2 GIVN Петр
+2 SURN Кочнев
+1 SEX M
+1 FAMS @F1761142@
+0 @I534155@ INDI
+1 NAME Петр /Кочнев/
+2 GIVN Петр
+2 SURN Кочнев
+1 SEX F
+1 FAMS @F1761142@
+0 @I135204@ INDI
+1 NAME Иван /Волков/
+2 GIVN Иван
+2 SURN Волков
+1 SEX M
+1 BIRT
+2 DATE 1914
+1 FAMS @F1558978@
+0 @I410012@ INDI
+1 SEX F
+1 FAMS @F1558978@
+0 @I610733@ INDI
+1 NAME Наталья /Кочнева/
+2 GIVN Наталья
+2 SURN Кочнева
+1 SEX F
+1 BIRT
+2 DATE 1957
+1 FAMC @F1709151@
+0 @I113470@ INDI
+1 NAME Сергей /Першин/
+2 GIVN Сергей
+2 SURN Першин
+1 SEX M
+1 BIRT
+2 DATE 7 NOV 1950
+1 FAMC @F1766693@
+1 FAMS @F1491765@
+1 NOTE На самом деле 6 ноября жили
+2 CONT
+0 @I665251@ INDI
+1 NAME Сергей /Першина/
+2 GIVN Сергей
+2 SURN Першина
+1 NAME Чебоксары
+1 SEX M
+1 FAMC @F1491765@
+1 FAMS @F2001708@
+1 OBJE @O665251@
+0 @I588961@ INDI
+1 NAME Мария  /Захаров/
+2 GIVN Мария
+2 SURN Захаров
+1 SEX F
+1 BIRT
+2 DATE 30 APR 1979
+1 FAMC @F1491765@
+1 FAMS @F1765953@
+0 @I194517@ INDI
+1 NAME Ольга /Першина/
+2 GIVN Ольга
+2 SURN Першина
+1 SEX F
+1 FAMC @F1168874@
+1 FAMS @F2001708@
+1 OBJE @O194517@
+0 @I103531@ INDI
+1 NAME Александр /Захаров/
+2 GIVN Александр
+2 SURN Захаров
+1 SEX M
+1 BIRT
+2 DATE 30 AUG 1974
+1 FAMS @F1765953@
+1 NOTE Чуваш
+0 @I778220@ INDI
+1 NAME Артём /Захаров/
+2 GIVN Артём
+2 SURN Захаров
+1 SEX M
+1 BIRT
+2 DATE 7 MAY 2010
+1 FAMC @F1765953@
+0 @I386543@ INDI
+1 NAME Виктор /Захаров/
+2 GIVN Виктор
+2 SURN Захаров
+1 SEX M
+1 BIRT
+2 DATE 6 JUN 2011
+1 FAMC @F1765953@
+0 @I974052@ INDI
+1 NAME Екатерина /Захарова/
+2 GIVN Екатерина
+2 SURN Захарова
+1 SEX F
+1 BIRT
+2 DATE 31 JAN 2015
+1 FAMC @F1765953@
+0 @I76167@ INDI
+1 NAME Марк /Першин/
+2 GIVN Марк
+2 SURN Першин
+1 SEX M
+1 FAMC @F2001708@
+0 @I527934@ INDI
+1 NAME Ева /Першина/
+2 GIVN Ева
+2 SURN Першина
+1 SEX F
+1 FAMC @F2001708@
+0 @I646099@ INDI
+1 SEX M
+1 FAMS @F1766693@
+0 @I96663@ INDI
+1 SEX F
+1 FAMS @F1766693@
+0 @I328452@ INDI
+1 SEX U
+1 FAMC @F1766693@
+0 @I791834@ INDI
+1 SEX U
+1 FAMC @F1766693@
+0 @I281825@ INDI
+1 SEX U
+1 FAMC @F1766693@
+0 @I245837@ INDI
+1 SEX U
+1 FAMC @F1766693@
+0 @I489457@ INDI
+1 SEX U
+1 FAMC @F1766693@
+0 @I14606@ INDI
+1 NAME Андрей /Штабель/
+2 GIVN Андрей
+2 SURN Штабель
+1 SEX M
+1 BIRT
+2 DATE 1914
+1 DEAT
+2 DATE 1961
+1 FAMC @F1188284@
+1 FAMS @F1826011@
+1 OBJE @O14606@
+0 @I281262@ INDI
+1 NAME Федор /Штабель/
+2 GIVN Федор
+2 SURN Штабель
+1 SEX M
+1 BIRT
+2 DATE 26 FEB 1916
+1 DEAT
+2 DATE 20 JUL 1990
+1 FAMC @F1188284@
+1 FAMS @F2017963@
+1 OBJE @O281262@
+0 @I218432@ INDI
+1 NAME Лида /Штабель/
+2 GIVN Лида
+2 SURN Штабель
+1 SEX F
+1 BIRT
+2 DATE 1928
+1 DEAT
+2 DATE 2007
+1 FAMC @F1188284@
+1 FAMS @F1598867@
+1 NOTE Младшая сестра Саши
+0 @I32168@ INDI
+1 NAME Яша /Штабель/
+2 GIVN Яша
+2 SURN Штабель
+1 NAME Узнал из excel древа Штабелей
+1 SEX M
+1 BIRT
+2 DATE 1918
+1 FAMC @F1188284@
+0 @I910369@ INDI
+1 NAME Миля /Штабель/
+2 GIVN Миля
+2 SURN Штабель
+1 NAME Узнал из excel древа Штабелей
+1 SEX F
+1 BIRT
+2 DATE 1907
+1 DEAT
+2 DATE 1943
+1 FAMC @F1188284@
+1 FAMS @F1122474@
+0 @I468795@ INDI
+1 NAME Гельмут /Губерт/
+2 GIVN Гельмут
+2 SURN Губерт
+1 SEX M
+1 FAMS @F1598867@
+0 @I250472@ INDI
+1 NAME Неля /Губерт/
+2 GIVN Неля
+2 SURN Губерт
+1 SEX F
+1 BIRT
+2 DATE 2 SEP 1962
+1 FAMC @F1598867@
+1 FAMS @F1571536@
+1 NOTE В Краснодарском крае, у Омана
+0 @I710246@ INDI
+1 NAME Ира /Губерт/
+2 GIVN Ира
+2 SURN Губерт
+1 SEX F
+1 BIRT
+2 DATE 1963
+1 FAMC @F1598867@
+1 FAMS @F1088691@
+1 NOTE Из Питера, от Отто
+2 CONT
+2 CONT знает лиза штабель
+2 CONT
+1 OBJE @O710246@
+0 @I419652@ INDI
+1 NAME Анатолий
+2 GIVN Анатолий
+1 SEX M
+1 FAMS @F1088691@
+1 NOTE От Лизы Штабель
+2 CONT
+1 OBJE @O419652@
+0 @I704701@ INDI
+1 SEX F
+1 FAMC @F1088691@
+1 FAMS @F1312085@
+0 @I660517@ INDI
+1 SEX M
+1 FAMC @F1088691@
+1 FAMS @F1489954@
+0 @I436128@ INDI
+1 SEX M
+1 FAMS @F1571536@
+0 @I861382@ INDI
+1 SEX M
+1 FAMC @F1571536@
+0 @I504505@ INDI
+1 NAME Роман
+2 GIVN Роман
+1 SEX M
+1 FAMC @F1571536@
+0 @I816549@ INDI
+1 NAME Фёдор /Бауэр/
+2 GIVN Фёдор
+2 SURN Бауэр
+1 SEX M
+1 FAMS @F1312324@
+0 @I434299@ INDI
+1 SEX F
+1 FAMS @F1312324@
+0 @I393438@ INDI
+1 NAME Мирита
+2 GIVN Мирита
+1 SEX F
+1 FAMC @F1312324@
+0 @I217877@ INDI
+1 NAME Даша
+2 GIVN Даша
+1 SEX F
+1 FAMC @F1554597@
+0 @I593439@ INDI
+1 SEX M
+1 FAMS @F1168874@
+0 @I511888@ INDI
+1 SEX F
+1 FAMS @F1168874@
+0 @I809182@ INDI
+1 NAME Агнесса /Тарасова/
+2 GIVN Агнесса
+2 SURN Тарасова
+1 SEX F
+1 BIRT
+2 DATE 2022
+1 FAMC @F2057997@
+0 @I551113@ INDI
+1 SEX M
+1 FAMS @F1311046@
+0 @I470507@ INDI
+1 NAME Наталья
+2 GIVN Наталья
+1 SEX F
+1 FAMC @F1219596@
+1 FAMS @F1311046@
+0 @I153675@ INDI
+1 SEX M
+1 FAMS @F1219596@
+0 @I911365@ INDI
+1 NAME Валентина
+2 GIVN Валентина
+1 SEX F
+1 FAMS @F1219596@
+0 @I533820@ INDI
+1 SEX M
+1 FAMS @F1370472@
+0 @I331463@ INDI
+1 NAME Марк /Тарасов/
+2 GIVN Марк
+2 SURN Тарасов
+1 SEX M
+1 FAMC @F1370472@
+1 OBJE @O331463@
+0 @I1040377@ INDI
+1 NAME Анастасия
+2 GIVN Анастасия
+1 SEX F
+1 FAMC @F1311046@
+0 @I123698@ INDI
+1 NAME Иван /Ростилов/
+2 GIVN Иван
+2 SURN Ростилов
+1 SEX M
+1 BIRT
+2 DATE 1881
+1 DEAT
+2 DATE 1944
+1 FAMC @F2000729@
+1 FAMS @F1555493@
+1 FAMS @F2043731@
+0 @I137555@ INDI
+1 NAME Марья /Назырина/
+2 GIVN Марья
+2 SURN Назырина
+1 SEX F
+1 BIRT
+2 DATE 1883
+1 DEAT
+2 DATE 1974
+1 FAMC @F1491573@
+1 FAMS @F1555493@
+0 @I68971@ INDI
+1 NAME Мария /Ростилова/
+2 GIVN Мария
+2 SURN Ростилова
+1 SEX F
+1 BIRT
+2 DATE 1918
+1 FAMC @F1555493@
+1 FAMS @F1359771@
+0 @I394253@ INDI
+1 NAME Михаил /Ростилов/
+2 GIVN Михаил
+2 SURN Ростилов
+1 SEX M
+1 BIRT
+2 DATE 1928
+1 FAMC @F1555493@
+1 FAMS @F1599333@
+1 NOTE Умер в 199...
+0 @I674728@ INDI
+1 NAME Леонид /Ростилов/
+2 GIVN Леонид
+2 SURN Ростилов
+1 SEX M
+1 BIRT
+2 DATE 1931
+1 DEAT
+2 DATE 2004
+1 FAMC @F1555493@
+1 FAMS @F1323467@
+0 @I4365@ INDI
+1 SEX F
+1 FAMS @F1323467@
+0 @I952261@ INDI
+1 SEX U
+1 FAMC @F1323467@
+0 @I450480@ INDI
+1 SEX U
+1 FAMC @F1323467@
+0 @I124173@ INDI
+1 SEX F
+1 FAMS @F1599333@
+0 @I759813@ INDI
+1 SEX U
+1 FAMC @F1599333@
+0 @I399481@ INDI
+1 SEX U
+1 FAMC @F1599333@
+0 @I799332@ INDI
+1 SEX M
+1 FAMS @F1359771@
+0 @I721434@ INDI
+1 SEX U
+1 FAMC @F1359771@
+0 @I377272@ INDI
+1 SEX U
+1 FAMC @F1359771@
+0 @I254116@ INDI
+1 SEX U
+1 FAMC @F1359771@
+0 @I1023894@ INDI
+1 NAME Максим /Ростилов/
+2 GIVN Максим
+2 SURN Ростилов
+1 SEX M
+1 FAMS @F2000729@
+0 @I207450@ INDI
+1 SEX F
+1 FAMS @F2000729@
+0 @I815300@ INDI
+1 NAME Александр /Ростилов/
+2 GIVN Александр
+2 SURN Ростилов
+1 SEX M
+1 FAMC @F2000729@
+0 @I821728@ INDI
+1 NAME Афанасий /Ростилов/
+2 GIVN Афанасий
+2 SURN Ростилов
+1 SEX M
+1 FAMC @F2000729@
+0 @I252619@ INDI
+1 NAME Клавдия /Ростилова/
+2 GIVN Клавдия
+2 SURN Ростилова
+1 SEX F
+1 FAMC @F2000729@
+0 @I60450@ INDI
+1 NAME Георгий /Ростилов/
+2 GIVN Георгий
+2 SURN Ростилов
+1 SEX M
+1 FAMC @F2000729@
+0 @I940174@ INDI
+1 NAME Григорий /Ростилов/
+2 GIVN Григорий
+2 SURN Ростилов
+1 SEX M
+1 FAMC @F2000729@
+0 @I68915@ INDI
+1 NAME Марья /Малычина/
+2 GIVN Марья
+2 SURN Малычина
+1 SEX F
+1 BIRT
+2 DATE 1882
+1 DEAT
+2 DATE 1912
+1 FAMC @F1180202@
+1 FAMS @F2043731@
+0 @I155749@ INDI
+1 NAME Иван /Малычин/
+2 GIVN Иван
+2 SURN Малычин
+1 SEX M
+1 FAMS @F1180202@
+0 @I146900@ INDI
+1 NAME /Малычина/
+2 SURN Малычина
+1 SEX F
+1 FAMS @F1180202@
+0 @I509375@ INDI
+1 NAME Андрей /Назырин/
+2 GIVN Андрей
+2 SURN Назырин
+1 SEX M
+1 FAMS @F1491573@
+0 @I548128@ INDI
+1 NAME /Назырина/
+2 SURN Назырина
+1 SEX F
+1 FAMS @F1491573@
+0 @I85793@ INDI
+1 NAME Владимир /Ростилов/
+2 GIVN Владимир
+2 SURN Ростилов
+1 SEX M
+1 BIRT
+2 DATE 1906
+1 DEAT
+2 DATE 1968
+1 FAMC @F2043731@
+1 FAMS @F1923573@
+1 NOTE Вероятное совпадение в «Памяти народа». В именном списке записан как «Растилов Влад. Иванович», 1906 года рождения, из Верхних Серёг Свердловской области. Ефрейтор. Призван Нижнесергинским РВК 13 июня 1944 года, прибыл в часть 15 июня. 26 июня 1944 года направлен в 19-ю миномётную бригаду. ЦАМО, ф. 10521, оп. 2, д. 169.
+2 CONT Именной список части: https://pamyat-naroda.ru/heroes/isp-chelovek_spisok18411123/
+0 @I470973@ INDI
+1 NAME Иван /Ростилов/
+2 GIVN Иван
+2 SURN Ростилов
+1 SEX M
+1 BIRT
+2 DATE 1908
+1 DEAT
+2 DATE 1942
+1 FAMC @F2043731@
+1 NOTE Возможное совпадение, требует проверки по семье. В анкете разыскиваемого Ивана Ивановича Ростилова из Верхних Серёг указан 1910 год рождения, в семейном древе — 1908. Призван Нижнесергинским РВК 8 июля 1941 года. По сведениям жены Натальи (отчество записано «Петр.»), последнее письмо было из Витебска, письменная связь прекратилась 23 июля 1941 года. В заключении военкомата указан как пропавший без вести. Дата смерти по анкете не установлена.
+2 CONT Анкета и её оборот, страницы 74–75: https://pamyat-naroda.ru/heroes/memorial-chelovek_dopolnitelnoe_donesenie8116474/
+0 @I156263@ INDI
+1 NAME Василий /Ростилов/
+2 GIVN Василий
+2 SURN Ростилов
+1 SEX M
+1 BIRT
+2 DATE 1910
+1 DEAT
+2 DATE 1934
+1 FAMC @F2043731@
+0 @I433022@ INDI
+1 NAME Николай /Ростилов/
+2 GIVN Николай
+2 SURN Ростилов
+1 SEX M
+1 BIRT
+2 DATE 1912
+1 DEAT
+2 DATE 1942
+1 FAMC @F2043731@
+1 NOTE Вероятное совпадение в «Памяти народа»: Николай Иванович Ростилов, 1912 года рождения, Верхние Серги. Служил в 1369-м стрелковом полку 417-й стрелковой дивизии. В документах о потерях встречаются две даты гибели — 9 января и 9 февраля 1943 года. По донесению Нижнесергинского РВК от 24 мая 1943 года № 571, старший лейтенант Ростилов был жив, находился в госпитале, жена получила от него письмо. В семейном древе указан 1942 год смерти. Окончательная судьба по этим документам не установлена.
+2 CONT Сводная карточка: https://pamyat-naroda.ru/heroes/person-hero100220798/
+2 CONT Донесение о потерях: https://pamyat-naroda.ru/heroes/memorial-chelovek_donesenie1163855426/
+2 CONT Уточняющий документ, строка 19: https://pamyat-naroda.ru/heroes/memorial-chelovek_dopolnitelnoe_donesenie73048159/
+0 @I949544@ INDI
+1 NAME Мария /Ширихина/
+2 GIVN Мария
+2 SURN Ширихина
+1 SEX F
+1 BIRT
+2 DATE 1909
+1 DEAT
+2 DATE 1985
+1 FAMS @F1923573@
+1 NOTE Примерно в 198...
+0 @I471030@ INDI
+1 NAME Анатолий /Ростилов/
+2 GIVN Анатолий
+2 SURN Ростилов
+1 SEX M
+1 FAMC @F1923573@
+1 FAMS @F1410005@
+0 @I865758@ INDI
+1 NAME Людмилла /Ростилова/
+2 GIVN Людмилла
+2 SURN Ростилова
+1 SEX F
+1 FAMS @F1410005@
+0 @I341759@ INDI
+1 NAME Ольга
+2 GIVN Ольга
+1 SEX F
+1 FAMC @F1410005@
+0 @I917689@ INDI
+1 NAME Екатерина /Иванова/
+2 GIVN Екатерина
+2 SURN Иванова
+1 SEX F
+1 BIRT
+2 DATE 1999
+1 FAMC @F1797277@
+1 NOTE Чемпион россии по прыжкам
+0 @I305851@ INDI
+1 NAME Клавдия /Захарова/
+2 GIVN Клавдия
+2 SURN Захарова
+1 SEX F
+1 BIRT
+2 DATE 21 NOV 1924
+1 DEAT
+2 DATE 19 JUL 1996
+1 FAMS @F2017963@
+1 FAMS @F1351507@
+1 OBJE @O305851@
+0 @I601680@ INDI
+1 NAME Лилия /Цимбалов/
+2 GIVN Лилия
+2 SURN Цимбалов
+1 NAME Штабель
+1 SEX F
+1 BIRT
+2 DATE 14 APR 1951
+1 FAMC @F2017963@
+1 FAMS @F1722882@
+1 FAMS @F1828174@
+1 OBJE @O601680@
+0 @I229352@ INDI
+1 SEX M
+1 FAMS @F1722882@
+0 @I575892@ INDI
+1 NAME Олег /Цимбалов/
+2 GIVN Олег
+2 SURN Цимбалов
+1 SEX M
+1 BIRT
+2 DATE 19 MAY 1972
+1 FAMC @F1722882@
+1 FAMS @F1960892@
+0 @I359140@ INDI
+1 NAME Илья
+2 GIVN Илья
+1 SEX M
+1 FAMC @F1722882@
+1 FAMS @F1402083@
+0 @I691639@ INDI
+1 NAME Милина
+2 GIVN Милина
+1 NAME Обновлено 01.01.2026
+1 SEX F
+1 FAMC @F1078516@
+1 FAMS @F1850852@
+1 NOTE Вроде упоминал дядя Отто о воспоминаниях из Киргизии
+0 @I722905@ INDI
+1 NAME Яков /Штабель/
+2 GIVN Яков
+2 SURN Штабель
+1 SEX M
+1 FAMS @F1441887@
+0 @I361933@ INDI
+1 SEX F
+1 FAMS @F1441887@
+0 @I557346@ INDI
+1 SEX M
+1 FAMS @F1725273@
+0 @I922607@ INDI
+1 NAME Яша
+2 GIVN Яша
+1 NAME Узнал из excel древа Штабелей
+1 SEX F
+1 FAMC @F1725273@
+0 @I56369@ INDI
+1 NAME Виктор
+2 GIVN Виктор
+1 NAME Узнал из excel древа Штабелей
+1 SEX M
+1 FAMC @F1725273@
+0 @I1016201@ INDI
+1 NAME Гильда
+2 GIVN Гильда
+1 NAME Узнал из excel древа Штабелей
+1 SEX F
+1 FAMC @F1725273@
+0 @I252102@ INDI
+1 NAME Ольга
+2 GIVN Ольга
+1 NAME Узнал из excel древа Штабелей
+1 SEX F
+1 FAMC @F1725273@
+0 @I109275@ INDI
+1 NAME Мария /Штабель/
+2 GIVN Мария
+2 SURN Штабель
+1 SEX F
+1 BIRT
+2 DATE 1903
+1 DEAT
+2 DATE 1934
+1 FAMC @F1188284@
+0 @I161454@ INDI
+1 NAME Милита /Циммер/
+2 GIVN Милита
+2 SURN Циммер
+1 SEX F
+1 BIRT
+2 DATE 1935
+1 DEAT
+2 DATE 1946
+1 FAMC @F1151183@
+0 @I225273@ INDI
+1 SEX F
+1 FAMS @F1624264@
+0 @I219321@ INDI
+1 SEX U
+1 FAMC @F1624264@
+0 @I86554@ INDI
+1 SEX U
+1 FAMC @F1624264@
+0 @I447904@ INDI
+1 SEX U
+1 FAMC @F1624264@
+0 @I889810@ INDI
+1 SEX U
+1 FAMC @F1624264@
+0 @I855767@ INDI
+1 SEX U
+1 FAMC @F1624264@
+0 @I602698@ INDI
+1 NAME Генрих
+2 GIVN Генрих
+1 SEX M
+1 FAMS @F1235892@
+0 @I238419@ INDI
+1 NAME Иван
+2 GIVN Иван
+1 SEX M
+1 FAMC @F1235892@
+0 @I94500@ INDI
+1 SEX M
+1 FAMS @F1850852@
+0 @I497209@ INDI
+1 NAME Рантье
+2 GIVN Рантье
+1 SEX U
+1 FAMC @F1850852@
+0 @I247702@ INDI
+1 NAME Елена
+2 GIVN Елена
+1 SEX F
+1 FAMC @F1850852@
+0 @I1042814@ INDI
+1 SEX U
+1 FAMC @F1850852@
+0 @I953478@ INDI
+1 SEX U
+1 FAMC @F1850852@
+0 @I557358@ INDI
+1 SEX U
+1 FAMC @F1850852@
+0 @I468881@ INDI
+1 NAME Ефрем /Бенке/
+2 GIVN Ефрем
+2 SURN Бенке
+1 SEX M
+1 FAMS @F1961899@
+0 @I718819@ INDI
+1 NAME Екатерина
+2 GIVN Екатерина
+1 SEX F
+1 BIRT
+2 DATE 1846
+1 DEAT
+2 DATE 1945
+1 FAMS @F1961899@
+0 @I439128@ INDI
+1 NAME Альвина
+2 GIVN Альвина
+1 SEX F
+1 FAMC @F1961899@
+1 FAMS @F1139495@
+0 @I670696@ INDI
+1 NAME Лида
+2 GIVN Лида
+1 SEX F
+1 FAMC @F1961899@
+0 @I632079@ INDI
+1 NAME Эрна
+2 GIVN Эрна
+1 SEX F
+1 FAMC @F1961899@
+0 @I138875@ INDI
+1 NAME Егор
+2 GIVN Егор
+1 SEX M
+1 FAMC @F1961899@
+0 @I592532@ INDI
+1 NAME Владимир
+2 GIVN Владимир
+1 SEX M
+1 FAMC @F1961899@
+0 @I811279@ INDI
+1 NAME Константин
+2 GIVN Константин
+1 SEX M
+1 FAMC @F1961899@
+0 @I270579@ INDI
+1 SEX M
+1 FAMS @F1139495@
+0 @I319511@ INDI
+1 NAME Эльза
+2 GIVN Эльза
+1 SEX F
+1 FAMC @F1139495@
+1 FAMS @F1886929@
+0 @I1044006@ INDI
+1 NAME Теодор
+2 GIVN Теодор
+1 SEX M
+1 FAMS @F1886929@
+0 @I99549@ INDI
+1 NAME Олег
+2 GIVN Олег
+1 SEX M
+1 FAMS @F1713395@
+0 @I120704@ INDI
+1 NAME Александра
+2 GIVN Александра
+1 SEX F
+1 FAMC @F1713395@
+0 @I843528@ INDI
+1 NAME Дарья
+2 GIVN Дарья
+1 SEX F
+1 FAMC @F1310828@
+0 @I188809@ INDI
+1 NAME Антон
+2 GIVN Антон
+1 SEX M
+1 FAMC @F1310828@
+0 @I453841@ INDI
+1 NAME Роман /Геер/
+2 GIVN Роман
+2 SURN Геер
+1 SEX M
+1 BIRT
+2 DATE 1935
+1 FAMS @F1374300@
+0 @I856244@ INDI
+1 NAME Наташа
+2 GIVN Наташа
+1 SEX F
+1 BIRT
+2 DATE 1959
+1 FAMC @F1374300@
+1 FAMS @F1715450@
+0 @I96534@ INDI
+1 NAME Виктор
+2 GIVN Виктор
+1 NAME Обновлено 01.01.2026
+1 SEX M
+1 BIRT
+2 DATE 1960
+1 FAMS @F1715450@
+0 @I746099@ INDI
+1 NAME Кирилл
+2 GIVN Кирилл
+1 NAME Обновлено 01.01.2026
+1 SEX M
+1 FAMC @F1715450@
+0 @I46543@ INDI
+1 NAME Дмитрий
+2 GIVN Дмитрий
+1 NAME Обновлено 01.01.2026
+1 SEX M
+1 FAMC @F1715450@
+0 @I805215@ INDI
+1 NAME Аня
+2 GIVN Аня
+1 NAME Обновлено 01.01.2026
+1 SEX M
+1 FAMC @F1715450@
+0 @I49349@ INDI
+1 NAME Лиля
+2 GIVN Лиля
+1 NAME Обновлено 01.01.2026
+1 SEX F
+1 BIRT
+2 DATE 1959
+1 DEAT
+2 DATE 2000
+1 FAMC @F1715450@
+1 FAMS @F2023653@
+0 @I513468@ INDI
+1 NAME Владимир /Бродовский/
+2 GIVN Владимир
+2 SURN Бродовский
+1 SEX M
+1 BIRT
+2 DATE 1955
+1 FAMS @F2023653@
+0 @I510245@ INDI
+1 NAME Григорий
+2 GIVN Григорий
+1 SEX M
+1 FAMS @F1196544@
+0 @I5143@ INDI
+1 SEX F
+1 FAMS @F1196544@
+0 @I1009194@ INDI
+1 NAME Татьяна
+2 GIVN Татьяна
+1 SEX F
+1 FAMC @F1611104@
+1 FAMS @F1971517@
+0 @I148825@ INDI
+1 NAME Николай
+2 GIVN Николай
+1 SEX M
+1 FAMS @F1611104@
+0 @I204932@ INDI
+1 NAME Ивановна /Юлия/
+2 GIVN Ивановна
+2 SURN Юлия
+1 SEX F
+1 FAMS @F1611104@
+0 @I474647@ INDI
+1 NAME Иван
+2 GIVN Иван
+1 SEX M
+1 FAMC @F1611104@
+1 FAMS @F1427242@
+0 @I877941@ INDI
+1 NAME Алёна
+2 GIVN Алёна
+1 SEX F
+1 FAMS @F1427242@
+0 @I259924@ INDI
+1 NAME Данил
+2 GIVN Данил
+1 SEX M
+1 BIRT
+2 DATE 2019
+1 FAMC @F1427242@
+0 @I566721@ INDI
+1 NAME Александр /Штабель/
+2 GIVN Александр
+2 SURN Штабель
+1 SEX M
+1 BIRT
+2 DATE 17 MAY 1964
+1 FAMC @F2017963@
+1 FAMS @F1455019@
+1 OBJE @O566721@
+0 @I241006@ INDI
+1 NAME Валерий /Штабель/
+2 GIVN Валерий
+2 SURN Штабель
+1 SEX M
+1 BIRT
+2 DATE 19 JAN 1956
+1 DEAT
+2 DATE 5 NOV 1988
+1 FAMC @F2017963@
+1 FAMS @F1381263@
+1 OBJE @O241006@
+0 @I53630@ INDI
+1 NAME Наталья /Штабель/
+2 GIVN Наталья
+2 SURN Штабель
+1 SEX F
+1 BIRT
+2 DATE 17 DEC 1955
+1 FAMS @F1381263@
+1 OBJE @O53630@
+0 @I559102@ INDI
+1 NAME Алексей /Штабель/
+2 GIVN Алексей
+2 SURN Штабель
+1 SEX M
+1 BIRT
+2 DATE 3 MAY 1977
+1 FAMC @F1381263@
+1 FAMS @F1421607@
+1 OBJE @O559102@
+0 @I912538@ INDI
+1 NAME Фёдор /Штабель/
+2 GIVN Фёдор
+2 SURN Штабель
+1 SEX M
+1 BIRT
+2 DATE 18 DEC 1985
+1 FAMC @F1381263@
+1 FAMS @F1408272@
+1 OBJE @O912538@
+0 @I43309@ INDI
+1 NAME Сергей /Штабель/
+2 GIVN Сергей
+2 SURN Штабель
+1 SEX M
+1 BIRT
+2 DATE 13 MAY 1978
+1 FAMC @F1381263@
+1 FAMS @F1521065@
+1 OBJE @O43309@
+0 @I119802@ INDI
+1 NAME Светлана /Штабель/
+2 GIVN Светлана
+2 SURN Штабель
+1 SEX F
+1 BIRT
+2 DATE 31 OCT 1977
+1 FAMS @F1421607@
+1 NOTE От Вики Штабель
+2 CONT
+2 CONT Др может быть не точное
+1 OBJE @O119802@
+0 @I302124@ INDI
+1 NAME Никита /Штабель/
+2 GIVN Никита
+2 SURN Штабель
+1 SEX M
+1 BIRT
+2 DATE 2001
+1 FAMC @F1421607@
+1 FAMS @F1565486@
+1 OBJE @O302124@
+0 @I476748@ INDI
+1 NAME Олеся /Штабель/
+2 GIVN Олеся
+2 SURN Штабель
+1 NAME Кершман
+1 SEX F
+1 BIRT
+2 DATE 22 AUG 1979
+1 FAMS @F1521065@
+1 OBJE @O476748@
+0 @I967221@ INDI
+1 NAME Настя
+2 GIVN Настя
+1 SEX F
+1 FAMC @F1521065@
+1 OBJE @O967221@
+0 @I491473@ INDI
+1 NAME Вероника /Штабель/
+2 GIVN Вероника
+2 SURN Штабель
+1 SEX F
+1 FAMC @F1521065@
+1 OBJE @O491473@
+0 @I410262@ INDI
+1 NAME Юлия
+2 GIVN Юлия
+1 SEX F
+1 FAMS @F1408272@
+1 OBJE @O410262@
+0 @I515297@ INDI
+1 NAME Ангелина /Штабель/
+2 GIVN Ангелина
+2 SURN Штабель
+1 SEX F
+1 BIRT
+2 DATE 2010
+1 FAMC @F1408272@
+1 OBJE @O515297@
+0 @I487595@ INDI
+1 NAME Валерия /Штабель/
+2 GIVN Валерия
+2 SURN Штабель
+1 SEX F
+1 BIRT
+2 DATE 2016
+1 FAMC @F1408272@
+1 OBJE @O487595@
+0 @I182223@ INDI
+1 NAME Лариса /Штабель/
+2 GIVN Лариса
+2 SURN Штабель
+1 SEX F
+1 FAMS @F1455019@
+1 OBJE @O182223@
+0 @I465857@ INDI
+1 NAME Ирина /Штабель/
+2 GIVN Ирина
+2 SURN Штабель
+1 SEX F
+1 FAMC @F1455019@
+1 NOTE Сгорела со слов Вики Штабель
+2 CONT
+0 @I1019616@ INDI
+1 NAME Павел /Штабель/
+2 GIVN Павел
+2 SURN Штабель
+1 SEX M
+1 BIRT
+2 DATE 11 NOV 1987
+1 FAMC @F1455019@
+1 FAMS @F1342952@
+0 @I665929@ INDI
+1 NAME Елена /Штабель/
+2 GIVN Елена
+2 SURN Штабель
+1 SEX F
+1 BIRT
+2 DATE 14 AUG 1990
+1 FAMS @F1342952@
+0 @I434400@ INDI
+1 NAME Маргарита /Штабель/
+2 GIVN Маргарита
+2 SURN Штабель
+1 SEX F
+1 BIRT
+2 DATE 2010
+1 FAMC @F1342952@
+0 @I974591@ INDI
+1 NAME Настя
+2 GIVN Настя
+1 SEX F
+1 FAMS @F1565486@
+1 OBJE @O974591@
+0 @I324167@ INDI
+1 NAME Юлия
+2 GIVN Юлия
+1 SEX F
+1 FAMC @F1828174@
+1 FAMS @F1436136@
+1 NOTE Пришахтинск город со слов Вики Штабель
+2 CONT
+0 @I358711@ INDI
+1 NAME Марина
+2 GIVN Марина
+1 SEX F
+1 FAMS @F1960892@
+0 @I965695@ INDI
+1 NAME Евгений
+2 GIVN Евгений
+1 SEX M
+1 FAMC @F1960892@
+0 @I338836@ INDI
+1 NAME Никита
+2 GIVN Никита
+1 SEX M
+1 FAMC @F1960892@
+0 @I687564@ INDI
+1 SEX F
+1 FAMS @F1402083@
+0 @I980881@ INDI
+1 SEX U
+1 FAMC @F1402083@
+0 @I842349@ INDI
+1 SEX U
+1 FAMC @F1402083@
+0 @I574121@ INDI
+1 NAME /Штабель/
+2 SURN Штабель
+1 SEX F
+1 FAMS @F1826011@
+1 OBJE @O574121@
+0 @I612690@ INDI
+1 NAME Ирина /Штабель/
+2 GIVN Ирина
+2 SURN Штабель
+1 SEX F
+1 FAMC @F1826011@
+1 NOTE Жила в Мелитополе со слов дочери Фёдора Лилии
+2 CONT
+0 @I920903@ INDI
+1 SEX M
+1 FAMS @F1122474@
+0 @I236444@ INDI
+1 NAME Ольга
+2 GIVN Ольга
+1 SEX F
+1 BIRT
+2 DATE 1920
+1 DEAT
+2 DATE 1980
+1 FAMC @F1122474@
+1 FAMS @F1647402@
+1 NOTE Прожила какое-то время, маленькая ростом со стороны
+2 CONT
+0 @I200806@ INDI
+1 SEX M
+1 FAMS @F1647402@
+0 @I571790@ INDI
+1 NAME Эмма
+2 GIVN Эмма
+1 SEX F
+1 FAMC @F1647402@
+0 @I1041743@ INDI
+1 SEX U
+1 FAMC @F1647402@
+0 @I572103@ INDI
+1 NAME Марина
+2 GIVN Марина
+1 SEX F
+1 FAMC @F1647402@
+1 NOTE Старшая, уехала в Германию со слов Лилии Федоровна
+2 CONT
+0 @I382213@ INDI
+1 SEX F
+1 FAMS @F1489954@
+0 @I4791@ INDI
+1 SEX M
+1 FAMC @F1489954@
+0 @I557998@ INDI
+1 SEX M
+1 FAMS @F1312085@
+0 @I631960@ INDI
+1 SEX M
+1 FAMC @F1312085@
+0 @I62808@ INDI
+1 SEX F
+1 FAMC @F1312085@
+0 @I495092@ INDI
+1 NAME Владимир /Величко/
+2 GIVN Владимир
+2 SURN Величко
+1 SEX M
+1 BIRT
+2 DATE 10 JAN 1948
+1 FAMS @F1828174@
+0 @I611560@ INDI
+1 SEX M
+1 FAMS @F1351507@
+0 @I240993@ INDI
+1 NAME Витька /Захаров/
+2 GIVN Витька
+2 SURN Захаров
+1 SEX M
+1 FAMC @F1351507@
+1 FAMS @F1738466@
+0 @I893158@ INDI
+1 NAME Лариса /Захарова/
+2 GIVN Лариса
+2 SURN Захарова
+1 SEX F
+1 FAMS @F1738466@
+0 @I119179@ INDI
+1 SEX M
+1 FAMS @F1436136@
+0 @I892206@ INDI
+1 NAME Илья
+2 GIVN Илья
+1 SEX M
+1 FAMC @F1436136@
+0 @F1290844@ FAM
+1 HUSB @I216382@
+1 WIFE @I128552@
+1 CHIL @I492736@
+0 @F1058170@ FAM
+1 HUSB @I159954@
+1 WIFE @I815010@
+1 CHIL @I380285@
+1 CHIL @I128552@
+1 CHIL @I467609@
+0 @F1148700@ FAM
+1 HUSB @I138444@
+1 WIFE @I993920@
+1 CHIL @I233971@
+1 CHIL @I921071@
+1 CHIL @I815010@
+1 CHIL @I369885@
+1 CHIL @I1046598@
+0 @F1250017@ FAM
+1 HUSB @I125113@
+1 WIFE @I1046598@
+1 CHIL @I904040@
+1 CHIL @I287192@
+1 CHIL @I719478@
+1 CHIL @I288307@
+1 CHIL @I331997@
+0 @F2076585@ FAM
+1 HUSB @I587058@
+1 WIFE @I287192@
+1 CHIL @I677892@
+1 CHIL @I841561@
+0 @F1967362@ FAM
+1 HUSB @I457592@
+1 WIFE @I331997@
+1 CHIL @I716697@
+0 @F1855223@ FAM
+1 HUSB @I288307@
+1 WIFE @I129447@
+1 CHIL @I980142@
+0 @F1201038@ FAM
+1 HUSB @I904040@
+1 WIFE @I357476@
+1 CHIL @I694583@
+1 CHIL @I204266@
+0 @F1403980@ FAM
+1 HUSB @I448484@
+1 WIFE @I467609@
+1 CHIL @I408909@
+1 CHIL @I1017966@
+0 @F1921974@ FAM
+1 HUSB @I921071@
+1 WIFE @I202694@
+1 CHIL @I37681@
+1 CHIL @I780340@
+0 @F1276174@ FAM
+1 HUSB @I502658@
+1 WIFE @I365743@
+1 CHIL @I216382@
+1 CHIL @I860769@
+1 CHIL @I16036@
+0 @F1706997@ FAM
+1 HUSB @I126644@
+1 WIFE @I860769@
+1 CHIL @I848581@
+1 CHIL @I580029@
+0 @F2057997@ FAM
+1 HUSB @I848581@
+1 WIFE @I89326@
+1 CHIL @I530153@
+1 CHIL @I494383@
+1 CHIL @I809182@
+0 @F1796095@ FAM
+1 HUSB @I611250@
+1 WIFE @I37721@
+1 CHIL @I587058@
+1 CHIL @I865049@
+1 CHIL @I173081@
+1 CHIL @I860285@
+0 @F1908860@ FAM
+1 HUSB @I865049@
+1 WIFE @I167523@
+1 CHIL @I551929@
+1 CHIL @I738735@
+1 CHIL @I794174@
+0 @F1919150@ FAM
+1 HUSB @I369885@
+1 WIFE @I752678@
+1 CHIL @I831874@
+1 CHIL @I564423@
+0 @F1554597@ FAM
+1 HUSB @I831874@
+1 WIFE @I42539@
+1 CHIL @I12790@
+1 CHIL @I217877@
+0 @F1151183@ FAM
+1 HUSB @I151738@
+1 WIFE @I46511@
+1 CHIL @I993920@
+1 CHIL @I161454@
+0 @F1188284@ FAM
+1 HUSB @I769309@
+1 WIFE @I190829@
+1 CHIL @I138444@
+1 CHIL @I866217@
+1 CHIL @I14606@
+1 CHIL @I281262@
+1 CHIL @I218432@
+1 CHIL @I938269@
+1 CHIL @I32168@
+1 CHIL @I910369@
+1 CHIL @I109275@
+0 @F1781260@ FAM
+1 HUSB @I368327@
+1 WIFE @I37681@
+1 CHIL @I913839@
+1 CHIL @I645822@
+0 @F1559302@ FAM
+1 HUSB @I859422@
+1 WIFE @I780340@
+1 CHIL @I476920@
+0 @F1195591@ FAM
+1 HUSB @I237507@
+1 WIFE @I780340@
+0 @F1562611@ FAM
+1 HUSB @I978025@
+1 WIFE @I908757@
+1 CHIL @I46511@
+1 CHIL @I710416@
+1 CHIL @I696472@
+0 @F1078516@ FAM
+1 HUSB @I535383@
+1 WIFE @I219903@
+1 CHIL @I151738@
+1 CHIL @I924495@
+1 CHIL @I306438@
+1 CHIL @I517091@
+1 CHIL @I545381@
+1 CHIL @I326343@
+1 CHIL @I691639@
+0 @F1797868@ FAM
+1 HUSB @I326343@
+1 WIFE @I104101@
+1 CHIL @I302747@
+1 CHIL @I929413@
+0 @F1753702@ FAM
+1 HUSB @I710416@
+1 WIFE @I716102@
+1 CHIL @I215185@
+1 CHIL @I645003@
+0 @F1567533@ FAM
+1 HUSB @I144811@
+1 WIFE @I645003@
+1 CHIL @I383721@
+1 CHIL @I606092@
+0 @F1986679@ FAM
+1 HUSB @I606092@
+1 WIFE @I1020698@
+1 CHIL @I540077@
+0 @F1797277@ FAM
+1 HUSB @I1010003@
+1 WIFE @I383721@
+1 CHIL @I917689@
+0 @F1169775@ FAM
+1 HUSB @I173081@
+1 WIFE @I24205@
+1 CHIL @I408881@
+1 CHIL @I200011@
+1 CHIL @I443703@
+0 @F1131916@ FAM
+1 HUSB @I365806@
+1 WIFE @I18149@
+1 CHIL @I159954@
+1 CHIL @I1011583@
+1 CHIL @I279878@
+0 @F1593315@ FAM
+1 HUSB @I405818@
+1 WIFE @I1011583@
+1 CHIL @I1042726@
+1 CHIL @I54122@
+0 @F1691072@ FAM
+1 HUSB @I472017@
+1 WIFE @I487378@
+1 CHIL @I18149@
+1 CHIL @I88843@
+1 CHIL @I249847@
+1 CHIL @I708872@
+1 CHIL @I614348@
+1 CHIL @I497503@
+0 @F1808920@ FAM
+1 HUSB @I316165@
+1 WIFE @I1042726@
+1 CHIL @I718874@
+0 @F1266960@ FAM
+1 HUSB @I630184@
+1 WIFE @I718874@
+1 CHIL @I1030621@
+1 CHIL @I881215@
+0 @F1200162@ FAM
+1 HUSB @I380285@
+1 WIFE @I104973@
+1 CHIL @I462821@
+1 CHIL @I97912@
+0 @F1238801@ FAM
+1 HUSB @I1030488@
+1 WIFE @I1037935@
+1 CHIL @I487378@
+0 @F1218069@ FAM
+1 HUSB @I279878@
+1 WIFE @I686581@
+0 @F1686540@ FAM
+1 HUSB @I92724@
+1 WIFE @I49996@
+1 CHIL @I686581@
+1 CHIL @I375691@
+0 @F1716581@ FAM
+1 HUSB @I493743@
+1 WIFE @I88843@
+1 CHIL @I334919@
+1 CHIL @I277725@
+0 @F2056476@ FAM
+1 HUSB @I380831@
+1 WIFE @I249847@
+1 CHIL @I1040572@
+0 @F1280316@ FAM
+1 HUSB @I43140@
+1 WIFE @I614348@
+1 CHIL @I14295@
+1 CHIL @I823229@
+1 CHIL @I415578@
+0 @F1671941@ FAM
+1 HUSB @I480240@
+1 WIFE @I553228@
+1 CHIL @I365806@
+1 CHIL @I697940@
+1 CHIL @I421078@
+0 @F1565659@ FAM
+1 HUSB @I697940@
+1 WIFE @I234768@
+1 CHIL @I471447@
+1 CHIL @I236251@
+0 @F1085129@ FAM
+1 HUSB @I574888@
+1 WIFE @I524928@
+1 CHIL @I480240@
+1 CHIL @I906944@
+0 @F1312073@ FAM
+1 HUSB @I906944@
+1 WIFE @I159174@
+1 CHIL @I898251@
+0 @F1716650@ FAM
+1 HUSB @I1012205@
+1 WIFE @I898251@
+1 CHIL @I364863@
+1 CHIL @I804189@
+1 CHIL @I866039@
+1 CHIL @I178491@
+0 @F1518866@ FAM
+1 HUSB @I88915@
+1 WIFE @I178491@
+1 CHIL @I674169@
+0 @F1988428@ FAM
+1 HUSB @I460384@
+1 WIFE @I415578@
+1 CHIL @I608146@
+1 CHIL @I450233@
+0 @F1900448@ FAM
+1 HUSB @I279878@
+1 WIFE @I169064@
+0 @F1386483@ FAM
+1 HUSB @I446443@
+1 WIFE @I708872@
+1 CHIL @I926178@
+1 CHIL @I839495@
+1 CHIL @I1025926@
+0 @F1778159@ FAM
+1 HUSB @I768838@
+1 WIFE @I393656@
+1 CHIL @I202694@
+0 @F2077827@ FAM
+1 HUSB @I211565@
+1 WIFE @I471447@
+1 CHIL @I811902@
+0 @F1872194@ FAM
+1 HUSB @I497503@
+1 WIFE @I314126@
+1 CHIL @I1041778@
+1 CHIL @I502232@
+0 @F2046583@ FAM
+1 HUSB @I208238@
+1 WIFE @I502232@
+0 @F1061312@ FAM
+1 HUSB @I58258@
+1 WIFE @I633557@
+1 CHIL @I630184@
+0 @F2039654@ FAM
+1 HUSB @I216382@
+1 WIFE @I647195@
+1 CHIL @I163645@
+1 CHIL @I613528@
+0 @F1672556@ FAM
+1 HUSB @I762157@
+1 WIFE @I696472@
+1 CHIL @I83008@
+0 @F1632634@ FAM
+1 HUSB @I83008@
+1 WIFE @I143805@
+1 CHIL @I669696@
+1 CHIL @I518524@
+0 @F1310828@ FAM
+1 HUSB @I669696@
+1 WIFE @I649318@
+1 CHIL @I843528@
+1 CHIL @I188809@
+0 @F1709151@ FAM
+1 HUSB @I176169@
+1 WIFE @I697808@
+1 CHIL @I125113@
+1 CHIL @I610733@
+0 @F1761142@ FAM
+1 HUSB @I385987@
+1 WIFE @I534155@
+1 CHIL @I176169@
+0 @F1558978@ FAM
+1 HUSB @I135204@
+1 WIFE @I410012@
+1 CHIL @I697808@
+0 @F1491765@ FAM
+1 HUSB @I113470@
+1 WIFE @I233971@
+1 CHIL @I665251@
+1 CHIL @I588961@
+0 @F2001708@ FAM
+1 HUSB @I665251@
+1 WIFE @I194517@
+1 CHIL @I527934@
+1 CHIL @I76167@
+0 @F1765953@ FAM
+1 HUSB @I103531@
+1 WIFE @I588961@
+1 CHIL @I974052@
+1 CHIL @I778220@
+1 CHIL @I386543@
+0 @F1766693@ FAM
+1 HUSB @I646099@
+1 WIFE @I96663@
+1 CHIL @I113470@
+1 CHIL @I328452@
+1 CHIL @I791834@
+1 CHIL @I281825@
+1 CHIL @I245837@
+1 CHIL @I489457@
+0 @F1598867@ FAM
+1 HUSB @I468795@
+1 WIFE @I218432@
+1 CHIL @I250472@
+1 CHIL @I710246@
+0 @F1088691@ FAM
+1 HUSB @I419652@
+1 WIFE @I710246@
+1 CHIL @I704701@
+1 CHIL @I660517@
+0 @F1571536@ FAM
+1 HUSB @I436128@
+1 WIFE @I250472@
+1 CHIL @I504505@
+1 CHIL @I861382@
+0 @F1312324@ FAM
+1 HUSB @I816549@
+1 WIFE @I434299@
+1 CHIL @I190829@
+1 CHIL @I393438@
+0 @F1168874@ FAM
+1 HUSB @I593439@
+1 WIFE @I511888@
+1 CHIL @I194517@
+0 @F1311046@ FAM
+1 HUSB @I551113@
+1 WIFE @I470507@
+1 CHIL @I89326@
+1 CHIL @I1040377@
+0 @F1219596@ FAM
+1 HUSB @I153675@
+1 WIFE @I911365@
+1 CHIL @I470507@
+0 @F1370472@ FAM
+1 HUSB @I533820@
+1 WIFE @I580029@
+1 CHIL @I331463@
+0 @F1555493@ FAM
+1 HUSB @I123698@
+1 WIFE @I137555@
+1 CHIL @I502658@
+1 CHIL @I68971@
+1 CHIL @I394253@
+1 CHIL @I674728@
+0 @F1323467@ FAM
+1 HUSB @I674728@
+1 WIFE @I4365@
+1 CHIL @I952261@
+1 CHIL @I450480@
+0 @F1599333@ FAM
+1 HUSB @I394253@
+1 WIFE @I124173@
+1 CHIL @I759813@
+1 CHIL @I399481@
+0 @F1359771@ FAM
+1 HUSB @I799332@
+1 WIFE @I68971@
+1 CHIL @I721434@
+1 CHIL @I377272@
+1 CHIL @I254116@
+0 @F2000729@ FAM
+1 HUSB @I1023894@
+1 WIFE @I207450@
+1 CHIL @I123698@
+1 CHIL @I815300@
+1 CHIL @I821728@
+1 CHIL @I252619@
+1 CHIL @I60450@
+1 CHIL @I940174@
+0 @F2043731@ FAM
+1 HUSB @I123698@
+1 WIFE @I68915@
+1 CHIL @I85793@
+1 CHIL @I470973@
+1 CHIL @I156263@
+1 CHIL @I433022@
+0 @F1180202@ FAM
+1 HUSB @I155749@
+1 WIFE @I146900@
+1 CHIL @I68915@
+0 @F1491573@ FAM
+1 HUSB @I509375@
+1 WIFE @I548128@
+1 CHIL @I137555@
+0 @F1923573@ FAM
+1 HUSB @I85793@
+1 WIFE @I949544@
+1 CHIL @I471030@
+0 @F1410005@ FAM
+1 HUSB @I471030@
+1 WIFE @I865758@
+1 CHIL @I341759@
+0 @F2017963@ FAM
+1 HUSB @I281262@
+1 WIFE @I305851@
+1 CHIL @I601680@
+1 CHIL @I241006@
+1 CHIL @I566721@
+0 @F1722882@ FAM
+1 HUSB @I229352@
+1 WIFE @I601680@
+1 CHIL @I575892@
+1 CHIL @I359140@
+0 @F1441887@ FAM
+1 HUSB @I722905@
+1 WIFE @I361933@
+1 CHIL @I769309@
+0 @F1725273@ FAM
+1 HUSB @I557346@
+1 WIFE @I866217@
+1 CHIL @I922607@
+1 CHIL @I252102@
+1 CHIL @I56369@
+1 CHIL @I1016201@
+0 @F1624264@ FAM
+1 HUSB @I517091@
+1 WIFE @I225273@
+1 CHIL @I219321@
+1 CHIL @I86554@
+1 CHIL @I447904@
+1 CHIL @I889810@
+1 CHIL @I855767@
+0 @F1235892@ FAM
+1 HUSB @I602698@
+1 WIFE @I545381@
+1 CHIL @I238419@
+0 @F1850852@ FAM
+1 HUSB @I94500@
+1 WIFE @I691639@
+1 CHIL @I497209@
+1 CHIL @I247702@
+1 CHIL @I1042814@
+1 CHIL @I953478@
+1 CHIL @I557358@
+0 @F1961899@ FAM
+1 HUSB @I468881@
+1 WIFE @I718819@
+1 CHIL @I908757@
+1 CHIL @I439128@
+1 CHIL @I670696@
+1 CHIL @I632079@
+1 CHIL @I138875@
+1 CHIL @I592532@
+1 CHIL @I811279@
+0 @F1139495@ FAM
+1 HUSB @I270579@
+1 WIFE @I439128@
+1 CHIL @I319511@
+0 @F1886929@ FAM
+1 HUSB @I1044006@
+1 WIFE @I319511@
+0 @F1713395@ FAM
+1 HUSB @I99549@
+1 WIFE @I518524@
+1 CHIL @I120704@
+0 @F1374300@ FAM
+1 HUSB @I453841@
+1 WIFE @I215185@
+1 CHIL @I856244@
+0 @F1715450@ FAM
+1 HUSB @I96534@
+1 WIFE @I856244@
+1 CHIL @I746099@
+1 CHIL @I46543@
+1 CHIL @I805215@
+1 CHIL @I49349@
+0 @F2023653@ FAM
+1 HUSB @I513468@
+1 WIFE @I49349@
+0 @F1196544@ FAM
+1 HUSB @I510245@
+1 WIFE @I5143@
+1 CHIL @I365743@
+0 @F1971517@ FAM
+1 HUSB @I163645@
+1 WIFE @I1009194@
+0 @F1611104@ FAM
+1 HUSB @I148825@
+1 WIFE @I204932@
+1 CHIL @I1009194@
+1 CHIL @I474647@
+0 @F1427242@ FAM
+1 HUSB @I474647@
+1 WIFE @I877941@
+1 CHIL @I259924@
+0 @F1381263@ FAM
+1 HUSB @I241006@
+1 WIFE @I53630@
+1 CHIL @I559102@
+1 CHIL @I43309@
+1 CHIL @I912538@
+0 @F1421607@ FAM
+1 HUSB @I559102@
+1 WIFE @I119802@
+1 CHIL @I302124@
+0 @F1521065@ FAM
+1 HUSB @I43309@
+1 WIFE @I476748@
+1 CHIL @I967221@
+1 CHIL @I491473@
+0 @F1408272@ FAM
+1 HUSB @I912538@
+1 WIFE @I410262@
+1 CHIL @I487595@
+1 CHIL @I515297@
+0 @F1455019@ FAM
+1 HUSB @I566721@
+1 WIFE @I182223@
+1 CHIL @I1019616@
+1 CHIL @I465857@
+0 @F1342952@ FAM
+1 HUSB @I1019616@
+1 WIFE @I665929@
+1 CHIL @I434400@
+0 @F1565486@ FAM
+1 HUSB @I302124@
+1 WIFE @I974591@
+0 @F1960892@ FAM
+1 HUSB @I575892@
+1 WIFE @I358711@
+1 CHIL @I965695@
+1 CHIL @I338836@
+0 @F1402083@ FAM
+1 HUSB @I359140@
+1 WIFE @I687564@
+1 CHIL @I980881@
+1 CHIL @I842349@
+0 @F1826011@ FAM
+1 HUSB @I14606@
+1 WIFE @I574121@
+1 CHIL @I612690@
+0 @F1122474@ FAM
+1 HUSB @I920903@
+1 WIFE @I910369@
+1 CHIL @I236444@
+0 @F1647402@ FAM
+1 HUSB @I200806@
+1 WIFE @I236444@
+1 CHIL @I572103@
+1 CHIL @I571790@
+1 CHIL @I1041743@
+0 @F1489954@ FAM
+1 HUSB @I660517@
+1 WIFE @I382213@
+1 CHIL @I4791@
+0 @F1312085@ FAM
+1 HUSB @I557998@
+1 WIFE @I704701@
+1 CHIL @I631960@
+1 CHIL @I62808@
+0 @F1828174@ FAM
+1 HUSB @I495092@
+1 WIFE @I601680@
+1 CHIL @I324167@
+0 @F1351507@ FAM
+1 HUSB @I611560@
+1 WIFE @I305851@
+1 CHIL @I240993@
+0 @F1738466@ FAM
+1 HUSB @I240993@
+1 WIFE @I893158@
+0 @F1436136@ FAM
+1 HUSB @I119179@
+1 WIFE @I324167@
+1 CHIL @I892206@
+0 @O492736@ OBJE
+1 FILE media/842fa6bff553f82e9de235eede95190cfd613f89732dc34233c183db64167fe2.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O216382@ OBJE
+1 FILE media/f1532171936075f73ece426df7a51590b5483a66be02b6c984b2ef3b152bf618.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O128552@ OBJE
+1 FILE media/66fe68c1bf9090c1fc9ca740522f7932806141381e341a5523821403c2928b52.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O159954@ OBJE
+1 FILE media/1430e645a7b61a0b0a70846f62dcaec81fc00a231bf649efeda1e35b4ff1df84.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O815010@ OBJE
+1 FILE media/7f28a102e19c2062a671ca4ed3a237d55dac3b79798bd5837a49301aee01077c.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O467609@ OBJE
+1 FILE media/ef414daa68f4942263dd1bb8804510881e6bf250872e5987095c5b0fe94381f0.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O380285@ OBJE
+1 FILE media/d5ee014917ecefd456716cf845d446b597957f6517168874eb60f4bb604f9a0b.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O138444@ OBJE
+1 FILE media/376db9768926ef064e5f774c7dc6d1040d4b768c388b264eab1964cc00e71ba9.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O993920@ OBJE
+1 FILE media/afce72979370a8b9b37892487b2633b84c58a8a15b1b25ddfff85023bd132816.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O921071@ OBJE
+1 FILE media/4ca29018b4c58598426ed0fddbe105a3aa0cce2caa8f3fb9fddad978a5a0d842.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O1046598@ OBJE
+1 FILE media/52622830db9c3430124113c02b710c98c51cc782796b02b77bce91c6cdc0be2c.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O125113@ OBJE
+1 FILE media/1941db7bd4b26fedf83ce444be756d07508ea622fcb60709c5d6bbcd2410bd13.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O287192@ OBJE
+1 FILE media/e049ab8784ee283751a48b2f8555ffe2e0e1328df8417671123dfe0cfa231a28.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O587058@ OBJE
+1 FILE media/95a680867de8f4e679d8e02d249d04aaede949ffed1b9468be7ed6ce82b99ec9.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O841561@ OBJE
+1 FILE media/2006aae4c6aee722e05cda5a2d81fde09ffac9acc58ddd13e6a3e47c9e33a126.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O904040@ OBJE
+1 FILE media/8868e59cf0b4be1c28545d4caca833c11402850eed09e828365e85174da5a2e3.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O719478@ OBJE
+1 FILE media/62da05c8bb0fcb9bf9165359dc2a4c2ac687564a34a1989ace231f58e1f34f83.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O288307@ OBJE
+1 FILE media/cc279996cd82101fcdfce9bd2bab2b1feaa2523f3abc75ed9892ff2f34a5da28.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O331997@ OBJE
+1 FILE media/a9038e359c0737c47263fd946f48652edf29a04cdd26533b8abaa815d06035b6.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O677892@ OBJE
+1 FILE media/a4630cd3dd2199222faeb5bca37a64c8b3ba40bf9e121bafca53e1eaf0226ad4.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O457592@ OBJE
+1 FILE media/4181908f9950fa6054d4040ed6d814bc5e53b5be997dae6d00810b142f47b786.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O129447@ OBJE
+1 FILE media/36945b6df62a5876498a774721914ab1e8b30bdcbe1f6f7b61a0cf5fa8b8fc9a.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O408909@ OBJE
+1 FILE media/34da5cb1c24d996f2311e62682f5051bc963ae3b40527c23c205a396ca32d040.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O1017966@ OBJE
+1 FILE media/9e99840bcba57162bbeb582f3a2207d64e5ee8dc2e59fd155f9873eecc802cfe.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O202694@ OBJE
+1 FILE media/0f4a6dd72852d7307540354639d32f5815c271d24fe28fac98fc1ffc3ae24b38.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O860769@ OBJE
+1 FILE media/fdfc5caa7de9178247c15572677c59d3ed052c1eda0dfaf337734219e7c5900d.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O580029@ OBJE
+1 FILE media/0e1a2088ab990b2266e805003eb9b493418d7f4c352d24ae3aab32339d3fdeda.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O611250@ OBJE
+1 FILE media/5e13f212efeb8e2cfff12fb36407486a08fb3692c148cfce85cb257ac1973113.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O233971@ OBJE
+1 FILE media/78c6fcbab12b52367d8658e7db7ee2aca3cd4c6f87c098c98ae891bac578a143.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O369885@ OBJE
+1 FILE media/f0a2e2ce770fe25af7929d4063dad705bdf8cb0f3cea4e45d306d20c9b36c860.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O564423@ OBJE
+1 FILE media/9e5cb7ee179cda3cbd58cdc365420b22baf7426a06704578fc6a940eb4a8d74e.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O831874@ OBJE
+1 FILE media/7cd39cc15b091f9f5d5c286ebdfb13b82de9d38b8e44cfe76d36fe8b4a26e80b.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O42539@ OBJE
+1 FILE media/cddf72dbbd212efc9c81cd78d794e1c7946e3d3fc63e48f0de31c36a3add0023.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O151738@ OBJE
+1 FILE media/6c5530ec69b6867799af140466f1edccbfe7b3b6bfc36bcd8c3fd8e579427747.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O46511@ OBJE
+1 FILE media/81db605c2c451f3ce15611ee6760cae7d6aaee654769290187c3016e98c3994b.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O190829@ OBJE
+1 FILE media/a2c70ba60cd288e259d1bbc8df2c362e350bcef72023f8355c90a706ea837d73.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O37681@ OBJE
+1 FILE media/4fc02bddfc9b0dc78120235a5e1976162fc8619a06102669582c4d1eeb8a6401.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O780340@ OBJE
+1 FILE media/0b47854f6730286ea1ca1d88c94b4fc5ce6c9cff81600a8f6c819620716d00ae.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O368327@ OBJE
+1 FILE media/30ec4d2cf19163c3a6dac1dda8f679fc0273b1570dd9dfab1a439f1d889939a5.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O913839@ OBJE
+1 FILE media/1cde08dba992dc429563e558c40f5f3ad646b855bc51ab5dba40be3f7614642c.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O645822@ OBJE
+1 FILE media/14229e57492dab9e6242686e2aff5c34ff256fff619cca09b33ad3919460b477.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O476920@ OBJE
+1 FILE media/7b7731e658c4fe44f08eb287a53ef4aca115745689a5ac5ac6f2d16fe4938027.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O866217@ OBJE
+1 FILE media/14857fbe94db565d2a20c3ec53ec59b460a1db87abe704008de99cbf9922d173.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O383721@ OBJE
+1 FILE media/eeec088ea50f3cf8274c500716a9dfe1052d2ee8835c72ee2c723ea146cffee7.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O606092@ OBJE
+1 FILE media/2c8cbcae69586a6d189698c30b764f989df455fb1417df5838fe10076bce01bd.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O1010003@ OBJE
+1 FILE media/134ee84598714a906ce85e277c26ce5db1cddf688ff866b7124078104bd49080.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O365806@ OBJE
+1 FILE media/453dcaf446affcfcf10f769ba4263d5919a2e0c8f863da29445a2419572c4ee0.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O18149@ OBJE
+1 FILE media/311f79de126a129afff5d27dd0bdb9ccd04dcb52acffa96bd5c3f66f34215d10.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O1011583@ OBJE
+1 FILE media/13d2ed9092a59dcc75156851693d2c893cd672e098edd87b91b1cc19cdec2ed5.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O405818@ OBJE
+1 FILE media/e248a3b4b4c1b74cd36a3118dfa8a071f89761f33529c5c161e2ec5487501aac.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O1042726@ OBJE
+1 FILE media/e84900bbec941def387ae24e457beea4b56c15787f81f3dda5c3428ebedcfd2f.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O487378@ OBJE
+1 FILE media/ba83b2e2158aa55a5fc1e73591363df217b77385506f3c0261e6912445d4dd36.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O279878@ OBJE
+1 FILE media/27a9608817211ba88bf17b2ea8942ea4b6320cb7cdf1ae54c51511afaf7b8407.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O316165@ OBJE
+1 FILE media/447c50be03ace58491ba7759126fb04209ae8b9931f330b2d160a3fd7746db99.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O718874@ OBJE
+1 FILE media/1738ce3a59e1593ef03742e0eeeffc7d362227fae2a6cfad4d305be71c12d411.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O630184@ OBJE
+1 FILE media/d35345d74f2a000468a6f613555c0f15eb7453bd424fd4be6b04e776903c8d67.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O881215@ OBJE
+1 FILE media/293c8e9de5841ccb7cbbaec8540a75c2cfdc9cd7c89cf85f551447f8bce40073.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O1030621@ OBJE
+1 FILE media/fd321788784af0aa28d1d3b51d91883d6f6dda0fce20cfcaa69e4f2a23f7337f.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O54122@ OBJE
+1 FILE media/74cc73c35e57b7d977c825fba8ec5b27be224518923f2098305903bb74ce867a.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O104973@ OBJE
+1 FILE media/17add3422bb463fb7106c0f01397152a2315a614d2608716fe947cef2a54c3e3.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O88843@ OBJE
+1 FILE media/4d78ccd29574bcd0651cbdd04438ae3d0d8ef5b4862fed3643ff78cbf3006a49.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O249847@ OBJE
+1 FILE media/3f98fd918fb49bc11a981013f93072dd14aba8c6e99b9dc25a239e07d02c6dac.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O493743@ OBJE
+1 FILE media/aefe4694488d7d41f8bb7af09ba183dcac9b8d276fa47efbdfe139989a68407a.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O277725@ OBJE
+1 FILE media/2a0e3594d3d57415b8d9869b88e3e3e0391c870650246bb307fb5478c524a411.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O334919@ OBJE
+1 FILE media/8c7ed694c27df5d7f00f6ab8677a696c21ff9b5870db620e908a3139c97ee807.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O708872@ OBJE
+1 FILE media/df20a1ed3a6ecbb7ac123a1cffc6a561647a923e5e82f40bf6f86c62212c2333.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O614348@ OBJE
+1 FILE media/06f3ac3f6fb067fae86d4241cbfac9365fbb1865a64c08cb7c698a6a4cf021c7.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O497503@ OBJE
+1 FILE media/689f3777cbd0fde0283b90592ed1c4fbf815810fc02e898dbf6d707075af97c5.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O14295@ OBJE
+1 FILE media/c07a9d5005b22e9d046113fcc7893c3933a560a08f7104e8707fe1f34d5682c2.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O823229@ OBJE
+1 FILE media/120d1ca966679524fd33fd11618ad99929cee50bbe70b9427a82998510f3b907.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O480240@ OBJE
+1 FILE media/4109fe7b70581482aef9344f909b850d39d63e0368f68d030cd878feeeecb491.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O553228@ OBJE
+1 FILE media/b6901e3c3390a4eea3f2aa342d240cf3548e2ec17112e219c386114330e271a9.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O697940@ OBJE
+1 FILE media/c9f4ada58b2865aa74e87a056596038eec01a19f3a70a46f7eca678e8bb771ee.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O421078@ OBJE
+1 FILE media/775ab63c6895f7a361e26d9a1a94c89942c91e6caee80832fdf26dc795eeb721.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O471447@ OBJE
+1 FILE media/12b4126914424b3482e145b88ade3ce0bd5d6fb45c457135f8684669d5e2ba16.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O898251@ OBJE
+1 FILE media/c00a8208fdb8a27ac5fccb51f7f523c53d35e4edbfbeeef8fdc38fbe99853c51.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O1012205@ OBJE
+1 FILE media/fcf0c2e79171c45d9a11faed3b5474d9d6bf2ac039559570957f7b8dccf2e18d.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O608146@ OBJE
+1 FILE media/cb06c000c359d02b4f59f8f88a9a9d97d38c450325a52ec552d9c5b56b2e67eb.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O450233@ OBJE
+1 FILE media/4b6ba97ec7d9b0da93792efbd3ba76c69b3a7eb9ca38de2d34498e287b026070.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O169064@ OBJE
+1 FILE media/8f4bd4e5b6b4714bd8ea85d54176f3e5efe8030941b9e1acf81cc524da704cba.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O446443@ OBJE
+1 FILE media/c8566fa4e1e427c0ac156b72014ec31d29430fe0aff583bda345e9434e05e8ac.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O768838@ OBJE
+1 FILE media/98f750b6442231300daabe8b4fe63be282827f3ca0d98e762ecba5032344958c.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O393656@ OBJE
+1 FILE media/44f4b3b30cd0c3ee60b048928896820c0def5981576df5e817421f872781c5fc.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O1041778@ OBJE
+1 FILE media/5b01128ecbaddfabd36b2bb380e07533d09aaeb5551d7af6dbcb8299b39223ef.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O502232@ OBJE
+1 FILE media/eec25299501b7be3ed52e45737cb5076ab9c438e083a26b05832ca82dac03b4d.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O208238@ OBJE
+1 FILE media/f0004d6a0e35f245f062ad1f0b9db44e8b29a5f08c5cd9bec3eedbc38189b2fd.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O633557@ OBJE
+1 FILE media/5ad9cfa95d5f7316bf160c953f3f92f13eda4601863825617a1eb4ca675ff8b9.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O613528@ OBJE
+1 FILE media/b15e7c0bcf605a15fdb9e216232cc3847d95a49dbbf3d3b94567082f0a573c01.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O163645@ OBJE
+1 FILE media/60a7cb5f9d82593fe121002b1d6cb5473603acd246859f01c04c791047af9745.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O462821@ OBJE
+1 FILE media/4cd7c3b6290a84c22c3131c369f07e93286f01ec5fa3897c386b348d92fe9fba.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O97912@ OBJE
+1 FILE media/bfbcf15195c1eb014070b9a44724cc292eb62a49fb99a790b907b39af3ef853a.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O83008@ OBJE
+1 FILE media/e845f9a2ebfaed2a91ad175cfe425c2436ae03501588ce4be9b7f614fee3069e.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O143805@ OBJE
+1 FILE media/f1357e77d1ece27d2bcdd236785963d27ac35c58e13806f47d4fe27c2ac43201.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O665251@ OBJE
+1 FILE media/02fb9c946893319e7cadf32e30943c5c92facea94f993278a56d55acec8831b6.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O194517@ OBJE
+1 FILE media/98e2a3e6b5d67b5676e37796f95469b355840b90af8d21b8c7a7d3d7309068e4.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O14606@ OBJE
+1 FILE media/974339d60cde157f4b35cdad50c677f451a587526d1365fba762731f6ee050a7.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O281262@ OBJE
+1 FILE media/43daf8c07d53e99b10dc3a2878d057d5b1006627ddf60156f49985a4a7867267.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O710246@ OBJE
+1 FILE media/b36ae484b34e75e66fba9ce615dca5e3aeba05fd517c4489ed8d89effefbf1bd.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O419652@ OBJE
+1 FILE media/f1157a5595a9b45300b959509011078276c7d874e0da65212d0dcdb43fe1fd8d.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O331463@ OBJE
+1 FILE media/c462c875c05a2b9644d9ce89fd7cd8fa20709c4a2fa49e9c21a97ba2dcf78e7a.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O305851@ OBJE
+1 FILE media/36afbdce3c88b275f3f8f62f72362f8655c8604cbc443149da547995a5624ea7.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O601680@ OBJE
+1 FILE media/233dd564f36ad4220e4d6861b5b10feca790b55fed5258e6c4d2bb5c273f7324.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O566721@ OBJE
+1 FILE media/79e60031b6a32538c88a17cbae2ba8d72c3dc8ab38fc0a960461959917dcdb8a.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O241006@ OBJE
+1 FILE media/d36319cabc4659db665edae388776f5186d5cefab630bd9d590d09c9a3d2bf26.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O53630@ OBJE
+1 FILE media/1d0497c673d52172a2b358ca5d333d821f107462d852ca54ac6dc13237834535.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O559102@ OBJE
+1 FILE media/7ae3efd86240f4677737d605489cdd5058ef43bcc81745838461736ab2848817.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O912538@ OBJE
+1 FILE media/53e48ea68de48e82964190fcd4a2b7b9e399191325e4c32b641184db8e810300.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O43309@ OBJE
+1 FILE media/755a9c22492e1fa7163d9495586c2b2ec6f98ebe74add74d7676cb8164fa6b45.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O119802@ OBJE
+1 FILE media/321191e4aafd1585771ec3a22bc7d80607f41a8392e14c1f63f468701d6ec9af.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O302124@ OBJE
+1 FILE media/a5ed43915d3f18083ca7150bb4d80cfe8f1c061726eaf08bbb4e7b0601160d06.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O476748@ OBJE
+1 FILE media/823f3a529c08c3e8ab25dcd369377ddd101d2b3f082426150148830f53c2b211.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O967221@ OBJE
+1 FILE media/abb9580660e62a415f1e08da7c39d8630cd412a32a288adec944dca1e3f632a4.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O491473@ OBJE
+1 FILE media/17ae63a49acb0202c27632ef419373658e6a008c65b84e15890bdd137982de33.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O410262@ OBJE
+1 FILE media/7d29fb5b9d5c3c4263d73cdf002eb2ea628c48f1b0c21c5046c176a3d1687fa6.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O515297@ OBJE
+1 FILE media/b0cbe08cb8fd24eb7fecfb5537a48a171f903912b9c2661b90fa717cbdde99ae.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O487595@ OBJE
+1 FILE media/4d0ea93c0d23057bd614dc6c40e43c26ac993b877eeef641c165bf205a89b25b.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O182223@ OBJE
+1 FILE media/ad198a56fd8b69ceef2860180bc05c6d8085c4c4ab1dd6f8e08ea0ff8e4c29a6.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O974591@ OBJE
+1 FILE media/3551e6196de91e50768095a2e0b466757d5e7d19993530e52b925882f44da98a.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 @O574121@ OBJE
+1 FILE media/1a60dc751196fadefba08d804884cc66c6e2db47fef5eb12116d3fb4e552bada.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+0 TRLR
