@@ -93,7 +93,7 @@ repository interfaces.
   including nested person and relationship lookups. Keep living-person details
   private by default.
 
-## Implementation and verification
+## Implementation constraints
 
 - Do not generate or regenerate `openapi.json`; the user manages this file manually.
 - Do not modify `README.md` unless the user specifically asks for it.
@@ -101,10 +101,37 @@ repository interfaces.
 - The app entry point is `api.main:app`; all backend code lives directly in
   `backend/src/`. Feature packages live in
   `src/feature/` and are imported as `feature.*`.
-- Document working setup and run commands in `backend/README.md` as they are
-  established. Do not claim that proposed commands or tooling already work.
+- When asked to update `backend/README.md`, document only verified setup and
+  run commands. Do not claim that proposed commands or tooling already work.
+
+## Test-driven development
+
+Use TDD for new behavior and bug fixes. Follow the `tdd` skill when available;
+the workflow below also applies when the skill is unavailable.
+
+1. Inspect existing code, tests, and test configuration before choosing commands
+   or adding tooling.
+2. Write a focused test for one observable behavior before changing production
+   code. For a bug fix, first write a regression test that reproduces the bug.
+3. Run the test and confirm it fails for the intended missing or incorrect
+   behavior. Unrelated setup or dependency errors do not count as a red test.
+4. Implement the minimum code needed to make the test pass, then run it again.
+5. Refactor while preserving behavior and rerun the relevant tests.
+6. Repeat for the next behavior and run the relevant regression suite before
+   finishing.
+
+- Test observable behavior rather than private implementation details. Do not
+  weaken assertions merely to make tests pass. Mock only necessary external
+  boundaries.
+- For behavior-preserving refactoring, establish passing coverage first and add
+  characterization tests where coverage is missing.
 - Add focused tests for new business behavior, particularly ancestry cycles,
   duplicate relationships, partial dates, and tree access boundaries. Keep
   database tests isolated from development and production data.
-- Run the checks relevant to a change and report results honestly. No test
-  runner, formatter, or linter is configured at the time this guidance is added.
+- Documentation-only and formatting-only changes do not require new tests.
+- If tests cannot run, report the blocker and do not claim a verified red–green
+  cycle. In the final response, summarize the behavior covered, the observed
+  failure before implementation, and the passing checks.
+- Run the checks relevant to a change and report results honestly. Inspect the
+  current project configuration rather than assuming a test runner, formatter,
+  or linter is available.
