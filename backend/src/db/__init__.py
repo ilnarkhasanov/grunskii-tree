@@ -1,1 +1,1 @@
-"""SQLite infrastructure."""
+"""PostgreSQL infrastructure."""
