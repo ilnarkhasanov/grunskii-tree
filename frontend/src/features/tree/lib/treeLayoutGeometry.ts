@@ -44,10 +44,11 @@ export function orthogonalPath(
   ].join(" ");
 }
 
-/** Рисует горизонтальную линию связи между партнёрами одной семьи */
+/** Рисует горизонтальную линию связи между партнёрами одной семьи. */
 export function partnerPath(
   memberIds: string[],
   positions: Map<string, Position>,
+  obstacleIds: string[] = [],
 ) {
   const members = memberIds
     .map((id) => positions.get(id))
@@ -59,6 +60,40 @@ export function partnerPath(
   const left = members[0];
   const right = members[members.length - 1];
   const y = left.y + PERSON_HEIGHT / 2;
+  const startX = left.x + PERSON_WIDTH;
+  const endX = right.x;
+  const obstacles = obstacleIds
+    .filter((id) => !memberIds.includes(id))
+    .map((id) => positions.get(id))
+    .filter(
+      (position): position is Position =>
+        Boolean(position) &&
+        position!.x > startX &&
+        position!.x + PERSON_WIDTH < endX &&
+        y >= position!.y &&
+        y <= position!.y + PERSON_HEIGHT,
+    )
+    .sort((first, second) => first.x - second.x);
 
-  return `M ${left.x + PERSON_WIDTH} ${y} L ${right.x} ${y}`;
+  if (obstacles.length === 0) {
+    return `M ${startX} ${y} L ${endX} ${y}`;
+  }
+
+  const maskPadding = 4;
+  const segments: string[] = [];
+  let segmentStart = startX;
+
+  for (const obstacle of obstacles) {
+    const segmentEnd = obstacle.x - maskPadding;
+    if (segmentEnd > segmentStart) {
+      segments.push(`M ${segmentStart} ${y} L ${segmentEnd} ${y}`);
+    }
+    segmentStart = obstacle.x + PERSON_WIDTH + maskPadding;
+  }
+
+  if (segmentStart < endX) {
+    segments.push(`M ${segmentStart} ${y} L ${endX} ${y}`);
+  }
+
+  return segments.join(" ");
 }

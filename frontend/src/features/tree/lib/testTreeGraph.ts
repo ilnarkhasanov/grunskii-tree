@@ -170,7 +170,7 @@ export const testTreeGraph: TreeGraph = {
   tree: {
     id: TEST_TREE_ID,
     title: "Грунское древо",
-    root_person_id: people[4].id,
+    session_person_id: people[4].id,
   },
   people,
   relationships,

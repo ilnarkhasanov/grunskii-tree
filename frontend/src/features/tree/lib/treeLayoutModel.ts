@@ -86,6 +86,13 @@ function personSurname(node: TreeFlowNode | undefined) {
   return node?.type === "person" ? (node.data.person.last_name ?? "") : "";
 }
 
+function partnerSideOrder(node: TreeFlowNode) {
+  if (node.type !== "person") return 1;
+  if (node.data.person.sex === "male") return 0;
+  if (node.data.person.sex === "female") return 2;
+  return 1;
+}
+
 function averageNeighborOrder(values: number[]) {
   return values.length > 0
     ? values.reduce((sum, value) => sum + value, 0) / values.length
@@ -355,12 +362,12 @@ export function createLayoutModel(
 
   const unitById = new Map(units.map((unit) => [unit.id, unit]));
 
-  const rootId = people.find(
-    (person) => person.type === "person" && person.data.isLayoutRoot,
+  const focusId = people.find(
+    (person) => person.type === "person" && person.data.isLayoutFocus,
   )?.id;
 
-  const rootSurname = rootId ? personSurname(personById.get(rootId)) : "";
-  const rootDistance = distancesFrom(rootId, graph);
+  const rootSurname = focusId ? personSurname(personById.get(focusId)) : "";
+  const rootDistance = distancesFrom(focusId, graph);
   const parentFamiliesByChild = new Map<string, string[]>();
 
   for (const [familyId, children] of childrenByFamily) {
@@ -438,24 +445,6 @@ export function createLayoutModel(
           (partnerDistance.get(left.id) ?? 0),
       );
     }
-    if (unit.people.length >= 3) {
-      const unitIds = new Set(unit.people.map((person) => person.id));
-      const sharedPartner = unit.people.find((person) => {
-        const partners = [...(partnersByPerson.get(person.id) ?? [])].filter(
-          (partnerId) => unitIds.has(partnerId),
-        );
-
-        return partners.length === unit.people.length - 1;
-      });
-
-      if (sharedPartner) {
-        const partners = unit.people.filter(
-          (person) => person.id !== sharedPartner.id,
-        );
-        unit.people = [partners[0], sharedPartner, ...partners.slice(1)];
-      }
-    }
-
     if (stablePersonOrder) {
       unit.people.sort((left, right) => {
         const leftOrder = stablePersonOrder.get(left.id);
@@ -468,6 +457,12 @@ export function createLayoutModel(
         return leftOrder - rightOrder;
       });
     }
+
+    // Правило проекта для супружеских блоков: все мужчины слева, все женщины
+    // справа. Стабильная сортировка сохраняет прежний порядок внутри группы.
+    unit.people.sort(
+      (left, right) => partnerSideOrder(left) - partnerSideOrder(right),
+    );
 
     if (primaryParentFamilyId) {
       childUnitsByFamily.set(primaryParentFamilyId, [
@@ -531,9 +526,22 @@ export function createLayoutModel(
 
   for (const childUnitIds of childUnitsByFamily.values()) {
     childUnitIds.sort(
-      (left, right) =>
-        (layoutOrder.get(left) ?? 0) - (layoutOrder.get(right) ?? 0) ||
-        left.localeCompare(right),
+      (left, right) => {
+        // Выбранный человек служит левой опорной точкой своей родительской
+        // семьи. Поэтому его блок идет первым, а ветви родных братьев и
+        // сестер продолжают дерево вправо, не сдвигая выбранного человека.
+        const leftContainsRoot = left === unitByPerson.get(focusId ?? "");
+        const rightContainsRoot = right === unitByPerson.get(focusId ?? "");
+
+        if (leftContainsRoot !== rightContainsRoot) {
+          return leftContainsRoot ? -1 : 1;
+        }
+
+        return (
+          (layoutOrder.get(left) ?? 0) - (layoutOrder.get(right) ?? 0) ||
+          left.localeCompare(right)
+        );
+      },
     );
   }
   return {

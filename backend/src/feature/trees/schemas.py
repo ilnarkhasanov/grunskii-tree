@@ -17,7 +17,7 @@ class TreeUpdate(PatchSchema):
 
 class Tree(TreeCreate):
     id: UUID
-    root_person_id: UUID
+    session_person_id: UUID
 
 
 class TreePage(Pagination):

@@ -4,6 +4,7 @@ import fullGraph from "../../../../public/mock-data/alexey-tree.json";
 import { testTreeGraph as mockTreeGraph } from "./testTreeGraph";
 import type { Person, TreeGraph } from "../model/types";
 import { adaptTreeGraph } from "./adaptTreeGraph";
+import { filterGenerations } from "./filterGenerations";
 import { layoutTree } from "./layoutTree";
 import { createLayoutModel, createStablePersonOrder } from "./treeLayoutModel";
 
@@ -42,8 +43,8 @@ describe("layoutTree", () => {
 
   it("размещает родителей главного человека рядом и выше него", async () => {
     const result = await layoutTree(adaptTreeGraph(mockTreeGraph));
-    const root = result.nodes.find(
-      (node) => node.id === mockTreeGraph.tree.root_person_id,
+    const sessionPerson = result.nodes.find(
+      (node) => node.id === mockTreeGraph.tree.session_person_id,
     );
     const firstParent = result.nodes.find(
       (node) => node.id === mockTreeGraph.people[0].id,
@@ -52,14 +53,14 @@ describe("layoutTree", () => {
       (node) => node.id === mockTreeGraph.people[1].id,
     );
 
-    expect(root).toBeDefined();
+    expect(sessionPerson).toBeDefined();
     expect(firstParent).toBeDefined();
     expect(secondParent).toBeDefined();
     expect(firstParent!.position.y).toBe(secondParent!.position.y);
     expect(Math.abs(firstParent!.position.x - secondParent!.position.x)).toBe(
       344,
     );
-    expect(root!.position.y).toBeGreaterThan(firstParent!.position.y);
+    expect(sessionPerson!.position.y).toBeGreaterThan(firstParent!.position.y);
   });
 
   it("размещает каждого партнера рядом с его родительской веткой", async () => {
@@ -108,8 +109,10 @@ describe("layoutTree", () => {
   it("не сдвигает выбранную карточку при изменении видимой части дерева", async () => {
     const source = adaptTreeGraph(mockTreeGraph);
     const initial = await layoutTree(source);
-    const rootId = mockTreeGraph.tree.root_person_id;
-    const initialRoot = initial.nodes.find((node) => node.id === rootId)!;
+    const sessionPersonId = mockTreeGraph.tree.session_person_id;
+    const initialSessionPerson = initial.nodes.find(
+      (node) => node.id === sessionPersonId,
+    )!;
     const reduced = {
       nodes: source.nodes.filter(
         (node) => node.id !== mockTreeGraph.people[7].id,
@@ -121,11 +124,16 @@ describe("layoutTree", () => {
       ),
     };
     const updated = await layoutTree(reduced, {
-      stableAnchor: { id: rootId, position: initialRoot.position },
+      stableAnchor: {
+        id: sessionPersonId,
+        position: initialSessionPerson.position,
+      },
     });
-    const updatedRoot = updated.nodes.find((node) => node.id === rootId)!;
+    const updatedSessionPerson = updated.nodes.find(
+      (node) => node.id === sessionPersonId,
+    )!;
 
-    expect(updatedRoot.position).toEqual(initialRoot.position);
+    expect(updatedSessionPerson.position).toEqual(initialSessionPerson.position);
   });
 
   it("повторно выравнивает родителей по центру над детьми", async () => {
@@ -147,6 +155,32 @@ describe("layoutTree", () => {
     expect(centerOf(positionsFor(parentIds))).toBeCloseTo(
       centerOf(positionsFor(childIds)),
     );
+  });
+
+  it("строит ветви братьев и сестер вправо от выбранного человека", async () => {
+    const selectedPersonId = "I216382"; // Ростилов Анатолий
+    const siblingIds = ["I860769", "I16036"];
+    const visibleGraph = filterGenerations(
+      fullGraph as TreeGraph,
+      null,
+      selectedPersonId,
+    );
+    const fullAdaptedGraph = adaptTreeGraph(
+      fullGraph as TreeGraph,
+      selectedPersonId,
+    );
+    const result = await layoutTree(
+      adaptTreeGraph(visibleGraph, selectedPersonId),
+      { stablePersonOrder: createStablePersonOrder(fullAdaptedGraph) },
+    );
+    const selected = result.nodes.find(
+      (node) => node.id === selectedPersonId,
+    )!;
+
+    for (const siblingId of siblingIds) {
+      const sibling = result.nodes.find((node) => node.id === siblingId)!;
+      expect(sibling.position.x).toBeGreaterThan(selected.position.x);
+    }
   });
 
   it("сохраняет порядок семей после сворачивания ветки", () => {
@@ -246,12 +280,56 @@ describe("layoutTree", () => {
     expect(sharedPartner).toBeDefined();
     expect(firstPartner).toBeDefined();
     expect(otherPartner).toBeDefined();
-    expect(sharedPartner!.position.x).toBeGreaterThan(
+    expect(sharedPartner!.position.x).toBeLessThan(
       Math.min(firstPartner!.position.x, otherPartner!.position.x),
     );
-    expect(sharedPartner!.position.x).toBeLessThan(
-      Math.max(firstPartner!.position.x, otherPartner!.position.x),
+    const distantPartnerEdge = result.edges.find(
+      (edge) => edge.target === secondFamilyId && edge.data?.treePath,
     );
+    const distantPartnerPath = String(distantPartnerEdge?.data?.treePath);
+
+    expect(distantPartnerPath.match(/M /g)).toHaveLength(2);
+    expect(secondFamily!.position.x).toBeGreaterThan(
+      firstPartner!.position.x + 280,
+    );
+    expect(secondFamily!.position.x + 12).toBeLessThan(
+      otherPartner!.position.x,
+    );
+  });
+
+  it("размещает нескольких мужей слева от жены", async () => {
+    const wife = mockTreeGraph.people[5];
+    const secondHusband: Person = {
+      ...mockTreeGraph.people[4],
+      id: "10000000-0000-4000-8000-000000000011",
+      first_name: "Сергей",
+      last_name: "Петров",
+    };
+    const graph: TreeGraph = {
+      ...mockTreeGraph,
+      people: [...mockTreeGraph.people, secondHusband],
+      relationships: [
+        ...mockTreeGraph.relationships,
+        {
+          id: "20000000-0000-4000-8000-000000000015",
+          tree_id: mockTreeGraph.tree.id,
+          kind: "partner",
+          person_a_id: secondHusband.id,
+          person_b_id: wife.id,
+          partnership: "married",
+        },
+      ],
+    };
+
+    const result = await layoutTree(adaptTreeGraph(graph));
+    const wifeNode = result.nodes.find((node) => node.id === wife.id)!;
+    const husbandNodes = [mockTreeGraph.people[4].id, secondHusband.id].map(
+      (id) => result.nodes.find((node) => node.id === id)!,
+    );
+
+    expect(
+      husbandNodes.every((husband) => husband.position.x < wifeNode.position.x),
+    ).toBe(true);
   });
 
   it("не рисует пустую линию у пары без детей", async () => {

@@ -57,7 +57,7 @@ export function PersonNode({ data, selected }: NodeProps<PersonFlowNode>) {
             ? "3px solid var(--mantine-color-forest-7)"
             : data.isRelationshipHighlighted
               ? "2px solid #806579"
-              : data.isRoot
+              : data.isSessionPerson
                 ? "2px solid var(--mantine-color-forest-6)"
                 : isDeceased
                   ? "1px solid #c8cbc7"
@@ -70,7 +70,7 @@ export function PersonNode({ data, selected }: NodeProps<PersonFlowNode>) {
             ? "0 0 0 4px #f8f6ef, 0 0 0 6px #91a596, 0 10px 24px rgba(55, 62, 54, 0.10)"
             : data.isRelationshipHighlighted
               ? "0 0 0 4px #f8f6ef, 0 0 0 6px #806579, 0 10px 24px rgba(80, 57, 75, 0.14)"
-              : data.isRoot
+              : data.isSessionPerson
                 ? "0 0 0 4px #f8f6ef, 0 0 0 6px #91a596, 0 10px 24px rgba(55, 62, 54, 0.10)"
                 : isDeceased
                   ? "0 4px 14px rgba(55, 62, 54, 0.05)"
@@ -140,7 +140,7 @@ export function PersonNode({ data, selected }: NodeProps<PersonFlowNode>) {
               >
                 {data.fullName}
               </Text>
-              {data.isRoot && (
+              {data.isSessionPerson && (
                 <Badge size="xs" variant="light" color="forest">
                   Вы
                 </Badge>
