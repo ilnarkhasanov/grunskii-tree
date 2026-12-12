@@ -5,12 +5,14 @@ from pydantic import Field, model_validator
 
 from api.schemas import Schema
 
+Parentage = Literal["biological", "adoptive", "foster", "unknown"]
+
 
 class ParentChildCreate(Schema):
     kind: Literal["parent_child"]
     parent_id: UUID
     child_id: UUID
-    parentage: Literal["biological", "adoptive", "foster", "unknown"] = "unknown"
+    parentage: Parentage = "unknown"
 
     @model_validator(mode="after")
     def distinct_endpoints(self) -> Self:

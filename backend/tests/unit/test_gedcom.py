@@ -14,7 +14,7 @@ def test_import_people_with_partial_dates():
         gedcom("0 @I1@ INDI\n1 NAME Ada /Example/\n1 SEX F\n1 BIRT\n2 DATE ABT FEB 1900"), "Example"
     )
     person = graph.people[0]
-    assert graph.tree.root_person_id == person.id
+    assert graph.tree.session_person_id == person.id
     assert person.tree_id == graph.tree.id
     assert (person.first_name, person.last_name, person.sex) == ("Ada", "Example", "female")
     assert person.birth_date.model_dump() == {
@@ -140,7 +140,7 @@ def test_tree_gedcom_fixture_contains_expected_people_and_relationships():
     mother = people[("Инна", "Грунская", 1975, 4, 17)]
     child = people[("Алексей", "Грунский мяу", 2003, 4, 3)]
 
-    assert graph.tree.root_person_id == child.id
+    assert graph.tree.session_person_id == child.id
     assert frozenset((father.id, mother.id)) in {
         frozenset((relationship.person_a_id, relationship.person_b_id))
         for relationship in graph.relationships

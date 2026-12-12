@@ -18,7 +18,7 @@ def get(connection: psycopg.Connection, tree_id: UUID) -> TreeGraph | None:
 
 
 def page(connection: psycopg.Connection, limit: int, offset: int) -> tuple[list[TreeGraph], int]:
-    total = connection.execute("SELECT count(*) FROM trees").fetchone()[0]
+    total = next(connection.execute("SELECT count(*) FROM trees"))[0]
     rows = connection.execute(
         "SELECT graph FROM trees ORDER BY sequence LIMIT %s OFFSET %s",
         (limit, offset),

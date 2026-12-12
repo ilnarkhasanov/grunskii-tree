@@ -53,7 +53,7 @@ def test_repeated_import_creates_isolated_trees(client):
     first = client.post("/trees/import", files={"file": ("one.ged", SAMPLE)}).json()
     second = client.post("/trees/import", files={"file": ("two.ged", SAMPLE)}).json()
     assert first["tree"]["id"] != second["tree"]["id"]
-    assert first["tree"]["root_person_id"] != second["tree"]["root_person_id"]
+    assert first["tree"]["session_person_id"] != second["tree"]["session_person_id"]
     graph = client.get(f"/trees/{second['tree']['id']}/graph").json()
     assert all(p["tree_id"] == second["tree"]["id"] for p in graph["people"])
     assert client.get("/trees").json()["total"] == 2
