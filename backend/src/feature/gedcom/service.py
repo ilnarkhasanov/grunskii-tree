@@ -3,15 +3,28 @@
 import re
 from collections import deque
 from dataclasses import dataclass, field
-from uuid import uuid4
+from uuid import UUID, uuid4
 
 from pydantic import ValidationError
 
 from feature.gedcom.schemas import GedcomImport, ImportWarning
-from feature.people.schemas import PartialDate, Person
-from feature.relationships.schemas import ParentChild, Partner, Relationship
+from feature.people.schemas import DateQualifier, PartialDate, Person, Sex
+from feature.relationships.schemas import Parentage, ParentChild, Partner, Relationship
 from feature.trees.schemas import Tree, TreeGraph
 from feature.trees.service import save_graph
+
+QUALIFIERS: dict[str | None, DateQualifier] = {
+    None: "exact",
+    "ABT": "about",
+    "BEF": "before",
+    "AFT": "after",
+}
+SEXES: dict[str, Sex] = {"M": "male", "F": "female"}
+PARENTAGES: dict[str, Parentage] = {
+    "birth": "biological",
+    "adopted": "adoptive",
+    "foster": "foster",
+}
 
 
 class InvalidGedcom(ValueError):
@@ -24,6 +37,11 @@ class Node:
     value: str = ""
     xref: str | None = None
     children: list["Node"] = field(default_factory=list)
+
+    def identifier(self) -> str:
+        if not self.xref:
+            raise InvalidGedcom("Individuals and families require identifiers.")
+        return self.xref
 
     def all(self, tag: str) -> list["Node"]:
         return [node for node in self.children if node.tag == tag]
@@ -80,7 +98,7 @@ def _date(value: str) -> PartialDate | None:
             year=int(year),
             month=months.index(month) + 1 if month else None,
             day=int(day) if day else None,
-            qualifier={None: "exact", "ABT": "about", "BEF": "before", "AFT": "after"}[qualifier],
+            qualifier=QUALIFIERS[qualifier],
             original_text=value,
         )
     except (ValueError, ValidationError) as exc:
@@ -88,8 +106,8 @@ def _date(value: str) -> PartialDate | None:
 
 
 def _relationships(records: list[Node], people: dict[str, Person]) -> list[Relationship]:
-    families = {r.xref: r for r in records if r.tag == "FAM"}
-    parentage = {}
+    families = {r.identifier(): r for r in records if r.tag == "FAM"}
+    parentage: dict[tuple[str, str], Parentage] = {}
     for record in records:
         if record.tag == "INDI":
             for link in record.all("FAMC") + record.all("FAMS"):
@@ -102,14 +120,13 @@ def _relationships(records: list[Node], people: dict[str, Person]) -> list[Relat
             for link in record.all("FAMC"):
                 if link.value not in families:
                     raise InvalidGedcom("An individual references an unknown family.")
-                parentage[record.xref, link.value] = {
-                    "birth": "biological",
-                    "adopted": "adoptive",
-                    "foster": "foster",
-                }.get(link.get("PEDI").value.lower(), "unknown")
+                parentage[record.identifier(), link.value] = PARENTAGES.get(
+                    link.get("PEDI").value.lower(), "unknown"
+                )
     result: list[Relationship] = []
-    seen = set()
-    edges = {p.id: [] for p in people.values()}
+    partners: set[tuple[UUID, UUID]] = set()
+    ancestry: set[tuple[UUID, UUID, Parentage]] = set()
+    edges: dict[UUID, list[UUID]] = {p.id: [] for p in people.values()}
     indegree = {p.id: 0 for p in people.values()}
     for family in families.values():
         parents = family.all("HUSB") + family.all("WIFE")
@@ -125,10 +142,9 @@ def _relationships(records: list[Node], people: dict[str, Person]) -> list[Relat
             raise InvalidGedcom("A family has multiple HUSB or WIFE entries.")
         if len(parents) == 2:
             a, b = sorted(people[p.value].id for p in parents)
-            key = ("partner", a, b)
-            if key in seen:
+            if (a, b) in partners:
                 raise InvalidGedcom("Duplicate partner link.")
-            seen.add(key)
+            partners.add((a, b))
             result.append(
                 Partner(
                     id=uuid4(),
@@ -143,21 +159,21 @@ def _relationships(records: list[Node], people: dict[str, Person]) -> list[Relat
             )
         for parent in parents:
             for child in children:
-                a, b = people[parent.value], people[child.value]
-                kind = parentage.get((child.value, family.xref), "unknown")
-                key = ("parent_child", a.id, b.id, kind)
-                if a.id == b.id or key in seen:
+                parent_id, child_id = people[parent.value].id, people[child.value].id
+                kind = parentage.get((child.value, family.identifier()), "unknown")
+                key = (parent_id, child_id, kind)
+                if parent_id == child_id or key in ancestry:
                     raise InvalidGedcom("Self or duplicate ancestry link.")
-                seen.add(key)
-                edges[a.id].append(b.id)
-                indegree[b.id] += 1
+                ancestry.add(key)
+                edges[parent_id].append(child_id)
+                indegree[child_id] += 1
                 result.append(
                     ParentChild(
                         id=uuid4(),
-                        tree_id=a.tree_id,
+                        tree_id=people[parent.value].tree_id,
                         kind="parent_child",
-                        parent_id=a.id,
-                        child_id=b.id,
+                        parent_id=parent_id,
+                        child_id=child_id,
                         parentage=kind,
                     )
                 )
@@ -165,10 +181,10 @@ def _relationships(records: list[Node], people: dict[str, Person]) -> list[Relat
     visited = 0
     while ready:
         visited += 1
-        for child in edges[ready.popleft()]:
-            indegree[child] -= 1
-            if indegree[child] == 0:
-                ready.append(child)
+        for child_id in edges[ready.popleft()]:
+            indegree[child_id] -= 1
+            if indegree[child_id] == 0:
+                ready.append(child_id)
     if visited != len(people):
         raise InvalidGedcom("Ancestry contains a cycle.")
     return result
@@ -224,8 +240,6 @@ def parse_gedcom(data: bytes, title: str) -> tuple[TreeGraph, list[ImportWarning
             if record.xref in identifiers:
                 raise InvalidGedcom("Duplicate record identifier.")
             identifiers.add(record.xref)
-        if record.tag in {"INDI", "FAM"} and not record.xref:
-            raise InvalidGedcom("Individuals and families require identifiers.")
         if record.tag != "INDI":
             continue
         dates = {}
@@ -244,22 +258,23 @@ def parse_gedcom(data: bytes, title: str) -> tuple[TreeGraph, list[ImportWarning
                 )
         name = record.get("NAME").value.split("/")
         try:
-            people[record.xref] = Person(
+            people[record.identifier()] = Person(
                 id=uuid4(),
                 tree_id=tree_id,
                 first_name=record.get("NAME").get("GIVN").value or name[0].strip(),
                 last_name=record.get("NAME").get("SURN").value
                 or (name[1].strip() if len(name) > 1 else ""),
                 notes="\n".join(_note(n) for n in record.all("NOTE")),
-                sex={"M": "male", "F": "female"}.get(record.get("SEX").value, "unknown"),
+                sex=SEXES.get(record.get("SEX").value, "unknown"),
                 life_status="deceased" if record.all("DEAT") else "unknown",
-                **dates,
+                birth_date=dates["birth_date"],
+                death_date=dates["death_date"],
             )
         except ValidationError as exc:
             raise InvalidGedcom("Individual fields exceed supported limits.") from exc
     if not people:
         raise InvalidGedcom("At least one individual is required.")
-    tree = Tree(id=tree_id, title=title, root_person_id=next(iter(people.values())).id)
+    tree = Tree(id=tree_id, title=title, session_person_id=next(iter(people.values())).id)
     return TreeGraph(
         tree=tree,
         people=list(people.values()),

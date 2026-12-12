@@ -7,6 +7,9 @@ from pydantic.json_schema import SkipJsonSchema
 
 from api.schemas import Pagination, PatchSchema, Schema
 
+DateQualifier = Literal["exact", "about", "before", "after"]
+Sex = Literal["male", "female", "unknown"]
+
 
 class PartialDate(Schema):
     """Unknown date is null on the person. No synthetic day/month values."""
@@ -14,7 +17,7 @@ class PartialDate(Schema):
     year: int = Field(ge=1, le=9999)
     month: int | None = Field(default=None, ge=1, le=12)
     day: int | None = Field(default=None, ge=1, le=31)
-    qualifier: Literal["exact", "about", "before", "after"] = "exact"
+    qualifier: DateQualifier = "exact"
     original_text: str | None = Field(
         default=None,
         max_length=200,
@@ -35,7 +38,7 @@ class PersonCreate(Schema):
     first_name: str = Field(default="", max_length=200)
     last_name: str = Field(default="", max_length=200)
     patronymic: str = Field(default="", max_length=200)
-    sex: Literal["male", "female", "unknown"] = "unknown"
+    sex: Sex = "unknown"
     birth_date: PartialDate | None = None
     death_date: PartialDate | None = None
     life_status: Literal["unknown", "living", "deceased"] = "unknown"
@@ -51,7 +54,7 @@ class PersonUpdate(PatchSchema):
     first_name: str | SkipJsonSchema[None] = Field(default=None, max_length=200)
     last_name: str | SkipJsonSchema[None] = Field(default=None, max_length=200)
     patronymic: str | SkipJsonSchema[None] = Field(default=None, max_length=200)
-    sex: Literal["male", "female", "unknown"] = "unknown"
+    sex: Sex = "unknown"
     birth_date: PartialDate | None = Field(default=None, json_schema_extra={"x-clearable": True})
     death_date: PartialDate | None = Field(default=None, json_schema_extra={"x-clearable": True})
     life_status: Literal["unknown", "living", "deceased"] | SkipJsonSchema[None] = None

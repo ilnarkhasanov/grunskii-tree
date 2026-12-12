@@ -19,9 +19,9 @@ def connect() -> Iterator[psycopg.Connection]:
             connection.execute(
                 "CREATE TABLE IF NOT EXISTS schema_migrations (version INTEGER PRIMARY KEY)"
             )
-            version = connection.execute(
-                "SELECT COALESCE(MAX(version), 0) FROM schema_migrations"
-            ).fetchone()[0]
+            version = next(
+                connection.execute("SELECT COALESCE(MAX(version), 0) FROM schema_migrations")
+            )[0]
             if version > len(MIGRATIONS):
                 raise RuntimeError("Database schema is newer than this application.")
             for index in range(version, len(MIGRATIONS)):
