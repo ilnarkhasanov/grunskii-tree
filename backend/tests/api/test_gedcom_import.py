@@ -9,8 +9,7 @@ SAMPLE = b"0 HEAD\n1 GEDC\n2 VERS 5.5.1\n1 CHAR UTF-8\n0 @I@ INDI\n1 NAME Ada /E
 
 
 @pytest.fixture
-def client(tmp_path, monkeypatch):
-    monkeypatch.setenv("DATABASE_PATH", str(tmp_path / "test.sqlite3"))
+def client(database):
     with TestClient(create_app()) as client:
         yield client
 

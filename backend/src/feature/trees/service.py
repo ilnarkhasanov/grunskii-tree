@@ -10,7 +10,7 @@ class TreeNotFound(LookupError):
 
 
 def save_graph(graph: TreeGraph) -> None:
-    with connect() as connection, connection:
+    with connect() as connection:
         repository.insert(connection, graph)
 
 
@@ -24,6 +24,6 @@ def get_graph(tree_id: UUID) -> TreeGraph:
 
 def list_trees(limit: int, offset: int) -> TreePage:
     with connect() as connection:
-        connection.execute("BEGIN")
+        connection.execute("SET TRANSACTION ISOLATION LEVEL REPEATABLE READ")
         graphs, total = repository.page(connection, limit, offset)
     return TreePage(items=[graph.tree for graph in graphs], total=total, limit=limit, offset=offset)
